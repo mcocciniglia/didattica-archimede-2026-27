@@ -122,8 +122,13 @@ non sono richieste in questo incontro.
 La lezione 5 utilizza 2 delle 6 ore già previste per U3. La lezione 6,
 “Rendere leggibile un documento e revisionarlo insieme”, ne utilizza altre 2:
 formattazione consapevole, commenti, risposte e prima collaborazione sullo
-stesso documento. Le 2 ore restanti sono destinate al completamento
-dell’unità. La numerazione delle lezioni 1–4
+stesso documento. La lezione 7 utilizza le 2 ore restanti per paragrafi,
+margini, rientri e spaziatura. La lezione 8, “Tabelle e immagini in Google
+Documenti”, è un approfondimento di circa 60 minuti su tabelle, disposizione
+delle immagini, testo alternativo, fonti e licenze. Questa ora aggiuntiva va
+conteggiata nella pianificazione effettiva di U3. La pianificazione
+dell’attività sulle presentazioni resta aperta e sarà definita in base al
+calendario disponibile. La numerazione delle lezioni 1–4
 resta invariata. Memorie, capacità e periferiche
 saranno riprese successivamente, con numerazione da definire; la presenza delle lezioni nel sito non
 attesta che siano state svolte in classe. L’anticipo non presuppone il
@@ -196,6 +201,8 @@ predisposto, correzione guidata e seconda possibilità.
 | 4 · U1 | Von Neumann | Simulazione del ciclo | Traccia del ciclo |
 | 5 · U3 | Il mio primo documento strutturato — Una guida al laboratorio | Stili, paragrafi, elenco numerato, tabella e Classroom | Guida organizzata, rivista e consegnata |
 | 6 · U3 | Rendere leggibile un documento e revisionarlo insieme | Google Documenti, formattazione, commenti e risposte | Guida migliorata e revisione motivata |
+| 7 · U3 | Paragrafi e impaginazione in Google Documenti | Margini, allineamenti, rientri e spaziatura | Racconto impaginato e conclusione personale |
+| 8 · U3 · approfondimento | Tabelle e immagini in Google Documenti · circa 60 minuti | Tabella, disposizione dell’immagine, testo alternativo, fonte e licenza | Copia completata con riepilogo e foto attribuita |
 | U1 · prevista, numero da definire | Memorie e capacità | RAM, massa e unità | Tabella comparativa |
 | U1 · prevista, numero da definire | Periferiche e scelta | Input/output e configurazione | Scelta motivata |
 

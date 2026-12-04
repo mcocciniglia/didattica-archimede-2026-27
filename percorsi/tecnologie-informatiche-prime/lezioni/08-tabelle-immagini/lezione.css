@@ -1,0 +1,11 @@
+.documento-atteso {
+  max-width: 100%;
+  height: auto;
+}
+
+@media print {
+  .lesson-nav,
+  .indice-passaggi {
+    display: none;
+  }
+}
