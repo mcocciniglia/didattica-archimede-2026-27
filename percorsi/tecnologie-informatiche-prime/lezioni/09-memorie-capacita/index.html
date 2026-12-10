@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lezione 9 per le classi prime: RAM, memoria di massa, SSD, HDD, bit, byte e capacità per interpretare una scheda tecnica.">
+  <title>Lezione 9 — Memorie, capacità e unità di misura</title>
+  <link rel="stylesheet" href="https://mcocciniglia.github.io/common/assets/style.css">
+  <link rel="stylesheet" href="https://mcocciniglia.github.io/common/assets/theme.css">
+  <link rel="stylesheet" href="../../../../assets/archimede.css">
+  <link rel="stylesheet" href="lezione.css">
+  <script defer src="https://mcocciniglia.github.io/common/assets/theme.js"></script>
+  <script defer src="../../../../assets/archimede.js"></script>
+  <link rel="icon" href="https://mcocciniglia.github.io/common/assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#contenuto">Vai al contenuto</a>
+  <header class="site-header"><div class="container site-bar">
+    <a class="brand" href="../../../../index.html"><span class="brand-mark" aria-hidden="true">A/27</span><span>Laboratori Archimede</span></a>
+    <nav class="site-nav" aria-label="Navigazione principale"><a href="../../index.html">Percorso</a><a href="#attivita-guidata">Attività</a><a href="#consegna">Consegna</a><button id="themeToggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Cambia tema"><span class="btn-label">Tema</span></button></nav>
+  </div></header>
+
+  <section class="hero"><div class="container">
+    <nav class="breadcrumb" aria-label="Percorso"><a href="../../../../index.html">Home</a><span aria-hidden="true">/</span><a href="../../index.html">Tecnologie informatiche</a><span aria-hidden="true">/</span><span>Lezione 9</span></nav>
+    <p class="eyebrow">Lezione 9 · U1 — Il computer · circa 120 minuti</p>
+    <h1>Memorie, capacità e unità di misura</h1>
+    <p class="lead">Perché una scheda indica 16 GB di memoria ad accesso casuale (RAM) e un’unità a stato solido (SSD) da 512 GB?</p>
+    <div class="meta-list"><span>Classi prime</span><span>Google Documenti, Drive e Classroom</span><span>Prerequisito: lezione 4</span><span>Prodotto: tabella comparativa motivata</span></div>
+    <div class="hero-actions"><a class="button" href="#memorie">Confronta le memorie</a><a class="button secondary" href="#attivita-autonoma">Vai alla consegna</a></div>
+  </div></section>
+
+  <main id="contenuto" class="container">
+    <section class="section reading" aria-labelledby="partenza">
+      <p class="eyebrow">Da dove partiamo</p>
+      <h2 id="partenza">Dalla memoria di Von Neumann alle memorie reali</h2>
+      <p>Nella <a href="../04-von-neumann/index.html">lezione 4</a> hai visto che, nel modello di Von Neumann, la memoria centrale contiene dati e istruzioni usati dalla CPU. Ora distinguiamo quella memoria dall’archiviazione che conserva documenti, fotografie e programmi anche dopo lo spegnimento.</p>
+      <p>Avvia il portatile assegnato, controlla la postazione e accedi all’account scolastico. Apri il compito della lezione in Classroom e crea nella cartella <code>Tecnologie informatiche</code> di Drive un Documento Google chiamato <code>Cognome_<wbr>Nome_<wbr>Classe_<wbr>L09_<wbr>Memorie</code>.</p>
+    </section>
+
+    <section class="section" aria-labelledby="obiettivi">
+      <p class="eyebrow">Al termine</p>
+      <h2 id="obiettivi">Che cosa saprai fare</h2>
+      <div class="card-grid">
+        <article class="card"><h3>Distinguere</h3><p>Spiegare il diverso compito di RAM e memoria di massa e riconoscere la volatilità della RAM.</p></article>
+        <article class="card"><h3>Confrontare</h3><p>Ordinare capacità, svolgere conversioni semplici e distinguere unità decimali e binarie.</p></article>
+        <article class="card"><h3>Interpretare</h3><p>Leggere RAM e archiviazione in una scheda tecnica e motivare una scelta.</p></article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="tempi">
+      <p class="eyebrow">Organizzazione</p>
+      <h2 id="tempi">Tempi di lavoro</h2>
+      <div class="table-wrap"><table>
+        <caption>Distribuzione dei 120 minuti</caption>
+        <thead><tr><th scope="col">Fase</th><th scope="col">Durata</th><th scope="col">Attività</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Avvio tecnico</th><td>10 min</td><td>Postazione, account, Classroom e documento.</td></tr>
+          <tr><th scope="row">Spiegazione</th><td>20 min</td><td>RAM, memoria di massa, fotografie e unità.</td></tr>
+          <tr><th scope="row">Esempi ed esercizi guidati</th><td>35 min</td><td>Documento aperto, scheda tecnica e conversioni.</td></tr>
+          <tr><th scope="row">Attività autonoma</th><td>35 min</td><td>Confronto tra tre configurazioni.</td></tr>
+          <tr><th scope="row">Controllo e consegna</th><td>10 min</td><td>Revisione del documento e consegna in Classroom.</td></tr>
+          <tr><th scope="row">Chiusura tecnica</th><td>10 min</td><td>Drive, disconnessione, spegnimento e riconsegna.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section id="memorie" class="section reading" aria-labelledby="titolo-memorie">
+      <p class="eyebrow">Due compiti diversi</p>
+      <h2 id="titolo-memorie">Lavorare adesso o conservare nel tempo</h2>
+      <p>Il computer deve tenere vicini alla CPU i dati che sta usando e deve anche conservare file e programmi per il futuro. Per questo utilizza memorie con compiti diversi.</p>
+      <aside class="callout"><span class="callout-icon" aria-hidden="true">i</span><div><h3>Parole nuove</h3><ul>
+        <li><strong>Random Access Memory (RAM, memoria ad accesso casuale):</strong> memoria centrale usata mentre programmi e dati sono in lavorazione.</li>
+        <li><strong>Memoria di massa:</strong> dispositivo che conserva programmi e file anche quando il computer è spento.</li>
+        <li><strong>Bit e byte:</strong> il bit può valere 0 oppure 1; un byte è un gruppo di 8 bit.</li>
+        <li><strong>Solid State Drive (SSD, unità a stato solido) e Hard Disk Drive (HDD, unità a disco rigido):</strong> due tipi di memoria di massa, rispettivamente senza parti meccaniche in movimento e con dischi magnetici rotanti.</li>
+      </ul></div></aside>
+
+      <figure class="infographic memory-photo ram-photo">
+        <img src="img/modulo-ram-ddr4.jpg" width="1600" height="613" loading="lazy" decoding="async" alt="Modulo di memoria RAM DDR4 con circuito nero, contatti dorati e dissipatore rosso.">
+        <figcaption><strong>Modulo RAM DDR4.</strong> La RAM contiene temporaneamente dati e istruzioni in uso. È <strong>volatile</strong>: se manca l’alimentazione, il suo contenuto si perde. Foto: ElooKoN, <a href="https://commons.wikimedia.org/wiki/File:RAM_Module_(SDRAM-DDR4).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; copia ridimensionata e compressa per il web.</figcaption>
+      </figure>
+
+      <div class="memory-photo-grid">
+        <figure class="infographic memory-photo">
+          <img src="img/ssd-aperto.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="Unità SSD da 2,5 pollici aperta: a sinistra si vede la scheda elettronica blu e a destra il contenitore nero, senza dischi o bracci meccanici.">
+          <figcaption><strong>SSD (Solid State Drive, unità a stato solido).</strong> Non ha dischi rotanti ed è in genere più veloce, silenzioso e resistente agli urti di un HDD. Foto: © Raimond Spekking, <a href="https://commons.wikimedia.org/wiki/File:Innovation_IT_SSD_2.5%22_1_TB_SATA_III_TLC_-_case_opened-7168.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; copia ridimensionata e compressa per il web.</figcaption>
+        </figure>
+        <figure class="infographic memory-photo">
+          <img src="img/hdd-aperto.jpg" width="1600" height="1224" loading="lazy" decoding="async" alt="Disco rigido da 2,5 pollici aperto: sono visibili il piatto circolare metallico e il braccio di lettura.">
+          <figcaption><strong>HDD (Hard Disk Drive, unità a disco rigido).</strong> Usa uno o più dischi magnetici e parti meccaniche in movimento. A parità di prezzo offre spesso più capacità di un SSD, ma è in genere più lento e sensibile agli urti. Foto: Evan-Amos, <a href="https://commons.wikimedia.org/wiki/File:Laptop-hard-drive-exposed.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>; copia ridimensionata e compressa per il web.</figcaption>
+        </figure>
+      </div>
+
+      <div class="table-wrap"><table>
+        <caption>RAM e memoria di massa a confronto</caption>
+        <thead><tr><th scope="col">Caratteristica</th><th scope="col">RAM</th><th scope="col">Memoria di massa</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Compito</th><td>Tenere dati e istruzioni che servono subito alla CPU.</td><td>Conservare sistema, programmi e file.</td></tr>
+          <tr><th scope="row">Dopo lo spegnimento</th><td>Il contenuto si perde: è volatile.</td><td>I dati salvati rimangono.</td></tr>
+          <tr><th scope="row">Capacità tipica</th><td>Di solito espressa in GB.</td><td>Di solito espressa in GB o TB.</td></tr>
+          <tr><th scope="row">Esempio</th><td>8 GB o 16 GB di RAM.</td><td>SSD da 512 GB o HDD da 2 TB.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section class="section reading" aria-labelledby="unita">
+      <p class="eyebrow">Misurare la capacità</p>
+      <h2 id="unita">Dal bit al terabyte</h2>
+      <p>La <strong>capacità</strong> indica quanti dati una memoria può contenere. Il bit è l’unità più piccola; 8 bit formano 1 byte. Nelle schede tecniche si incontrano soprattutto i multipli del byte.</p>
+      <div class="table-wrap"><table>
+        <caption>Unità decimali usate nelle schede tecniche</caption>
+        <thead><tr><th scope="col">Unità</th><th scope="col">Relazione</th><th scope="col">Esempio indicativo</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">1 KB — kilobyte</th><td>1.000 byte</td><td>Un breve file di testo.</td></tr>
+          <tr><th scope="row">1 MB — megabyte</th><td>1.000 KB</td><td>Una fotografia compressa.</td></tr>
+          <tr><th scope="row">1 GB — gigabyte</th><td>1.000 MB</td><td>Una parte della capacità di RAM o archiviazione.</td></tr>
+          <tr><th scope="row">1 TB — terabyte</th><td>1.000 GB</td><td>Un grande archivio di file.</td></tr>
+        </tbody>
+      </table></div>
+      <aside class="callout warning"><span class="callout-icon" aria-hidden="true">!</span><div><h3>Unità decimali e binarie</h3><p>Per SSD e HDD i produttori indicano di solito la capacità in unità <strong>decimali</strong>: 1 GB equivale a 1.000.000.000 byte. Le unità <strong>binarie</strong> usano potenze di 1.024: 1 gibibyte (GiB) equivale a 1.073.741.824 byte. Per questo un’unità venduta come 512 GB corrisponde a circa 477 GiB. Non è memoria scomparsa: è cambiata l’unità di misura.</p></div></aside>
+    </section>
+
+    <section id="attivita-guidata" class="section reading" aria-labelledby="titolo-guidata">
+      <p class="eyebrow">Esempio guidato · 35 minuti</p>
+      <h2 id="titolo-guidata">Aprire, modificare e salvare un documento</h2>
+      <ol class="steps">
+        <li><strong>Il documento è salvato.</strong><p>Il file si trova nella memoria di massa, per esempio su un SSD. Rimane disponibile anche a computer spento.</p></li>
+        <li><strong>Apri il documento.</strong><p>Il programma carica nella RAM i dati necessari per lavorare. La CPU usa dati e istruzioni presenti nella memoria centrale, come nel modello studiato nella lezione 4.</p></li>
+        <li><strong>Modifica il testo.</strong><p>Le modifiche sono elaborate mentre il documento è aperto. Finché non vengono salvate nella memoria di massa, non sono ancora una copia permanente.</p></li>
+        <li><strong>Salva.</strong><p>Il programma scrive la nuova versione nella memoria di massa. Il file aggiornato può essere riaperto dopo lo spegnimento.</p></li>
+      </ol>
+      <p><strong>Che cosa accade se il computer si spegne prima del salvataggio?</strong> Le modifiche presenti soltanto nella RAM possono andare perse; sul dispositivo rimane l’ultima versione salvata. Documenti Google salva spesso in automatico: in quel caso bisogna controllare che le modifiche siano già state sincronizzate con Drive. Una modifica ancora non sincronizzata può non arrivare al cloud.</p>
+      <div class="table-wrap"><table>
+        <caption>Completa oralmente il percorso dei dati</caption>
+        <thead><tr><th scope="col">Momento</th><th scope="col">Dove si trovano i dati?</th><th scope="col">Restano dopo lo spegnimento?</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Prima dell’apertura</th><td>Memoria di massa</td><td>Sì</td></tr>
+          <tr><th scope="row">Durante la modifica non salvata</th><td>RAM, nel modello semplificato</td><td>No: le modifiche non salvate si perdono</td></tr>
+          <tr><th scope="row">Dopo il salvataggio</th><td>RAM e nuova versione nella memoria di massa</td><td>Sì, per la copia salvata</td></tr>
+        </tbody>
+      </table></div>
+
+      <h3>Esercizi guidati sulle capacità</h3>
+      <p>Per questi esercizi usa le unità decimali della tabella, salvo quando compare GiB.</p>
+      <ol>
+        <li>Converti 24 bit in byte.</li>
+        <li>Converti 4.000 MB in GB.</li>
+        <li>Converti 2 TB in GB.</li>
+        <li>Ordina dalla capacità minore alla maggiore: 1 TB, 750 MB, 2 GB, 1.200 KB.</li>
+        <li>Spiega perché 512 GB e circa 477 GiB possono descrivere la stessa quantità di byte.</li>
+      </ol>
+      <details><summary>Aiuto per le conversioni</summary><p>Da bit a byte dividi per 8. Tra KB, MB, GB e TB decimali, salendo di un’unità dividi per 1.000; scendendo moltiplica per 1.000. Prima di ordinare capacità diverse, portale alla stessa unità.</p></details>
+    </section>
+
+    <section class="section reading" aria-labelledby="scheda-tecnica">
+      <p class="eyebrow">Leggere senza confondere</p>
+      <h2 id="scheda-tecnica">Come interpretare una scheda tecnica</h2>
+      <div class="table-wrap"><table>
+        <caption>Esempio di due righe di una scheda tecnica</caption>
+        <thead><tr><th scope="col">Voce</th><th scope="col">Valore</th><th scope="col">Che cosa indica</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Memoria RAM</th><td>16 GB</td><td>Spazio di lavoro temporaneo per programmi e dati in uso.</td></tr>
+          <tr><th scope="row">Archiviazione</th><td>SSD 512 GB</td><td>Tipo e capacità della memoria di massa che conserva i file.</td></tr>
+        </tbody>
+      </table></div>
+      <p>Più RAM può aiutare quando sono aperte molte applicazioni o file pesanti. Più memoria di massa permette di conservare più dati. Un SSD rende in genere più rapidi l’avvio e l’apertura dei file rispetto a un HDD. Questi dati, però, non bastano per giudicare un computer: contano anche processore, schermo, batteria, porte, sistema operativo, affidabilità, prezzo e uso previsto.</p>
+    </section>
+
+    <section id="attivita-autonoma" class="section" aria-labelledby="titolo-autonoma">
+      <p class="eyebrow">Ora prova tu · 35 minuti</p>
+      <h2 id="titolo-autonoma">Scegli una configurazione e motiva</h2>
+      <p>Nel Documento Google crea una tabella comparativa con i dati seguenti.</p>
+      <div class="table-wrap"><table>
+        <caption>Tre configurazioni ipotetiche</caption>
+        <thead><tr><th scope="col">Computer</th><th scope="col">RAM</th><th scope="col">Memoria di massa</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">A</th><td>8 GB</td><td>SSD 256 GB</td></tr>
+          <tr><th scope="row">B</th><td>16 GB</td><td>SSD 512 GB</td></tr>
+          <tr><th scope="row">C</th><td>8 GB</td><td>HDD 2 TB</td></tr>
+        </tbody>
+      </table></div>
+      <ol class="steps">
+        <li><strong>Confronta le configurazioni.</strong><p>Aggiungi alla tua tabella le colonne “Punto di forza”, “Limite” e “Uso consigliato”. Compilale con frasi brevi.</p></li>
+        <li><strong>Scegli per tre esigenze.</strong><p>Indica e motiva quale configurazione preferiresti per: lavorare con molte applicazioni contemporaneamente; conservare un grande archivio di fotografie e video; svolgere le normali attività scolastiche.</p></li>
+        <li><strong>Riconosci i limiti del confronto.</strong><p>Usa soltanto RAM e memoria di massa. Se due scelte sono difendibili, spiega quale altra informazione ti servirebbe. Concludi indicando almeno tre caratteristiche che mancano nella tabella e che controlleresti prima dell’acquisto.</p></li>
+        <li><strong>Ordina le capacità.</strong><p>Scrivi in ordine crescente: 512 GB, 8 GB, 2 TB, 256 GB, 16 GB.</p></li>
+        <li><strong>Esegui le conversioni.</strong><p>Calcola: 5.000 MB = … GB; 3 TB = … GB; 32 bit = … byte; 6 GB = … MB.</p></li>
+        <li><strong>Aggiungi le tue motivazioni.</strong><p>Scrivi da due a quattro frasi personali: una scelta motivata vale più del solo nome del computer.</p></li>
+      </ol>
+      <details><summary>Aiuto 1 — quale dato osservare?</summary><p>Per molte applicazioni osserva prima la RAM. Per un grande archivio osserva prima la capacità della memoria di massa. Per l’uso scolastico considera insieme spazio di lavoro, capacità e tipo di unità.</p></details>
+      <details><summary>Aiuto 2 — una scelta non dipende da due sole righe</summary><p>“Più grande” non significa sempre “più adatto”. Chiediti che cosa deve fare il computer e quali informazioni mancano: per esempio prezzo, processore, autonomia o peso.</p></details>
+    </section>
+
+    <section id="consegna" class="section reading" aria-labelledby="titolo-consegna">
+      <p class="eyebrow">Controllo e consegna · 10 minuti</p>
+      <h2 id="titolo-consegna">Verifica il documento</h2>
+      <ul>
+        <li>La tabella riporta senza errori RAM, tipo e capacità della memoria di massa dei computer A, B e C.</li>
+        <li>Hai motivato le tre scelte senza confondere RAM e spazio di archiviazione.</li>
+        <li>Hai ordinato le capacità e completato tutte le conversioni indicando le unità.</li>
+        <li>Hai scritto almeno tre caratteristiche mancanti dalla scheda tecnica.</li>
+        <li>Il file ha il nome richiesto, si trova nella cartella corretta di Drive ed è allegato al compito giusto.</li>
+      </ul>
+      <p>Apri l’allegato dal compito di Classroom, controlla che sia la versione completa e seleziona <strong>Consegna</strong>. Salvare in Drive e consegnare in Classroom sono due operazioni diverse.</p>
+      <details><summary>Domanda finale</summary><p>Un computer ha 16 GB di RAM e un SSD da 512 GB. Quale valore descrive lo spazio di lavoro temporaneo e quale la conservazione dei file? Che cosa accade alle due memorie quando spegni il computer?</p></details>
+    </section>
+
+    <section class="section reading" aria-labelledby="chiusura">
+      <p class="eyebrow">Chiusura tecnica · 10 minuti</p>
+      <h2 id="chiusura">Lascia la postazione pronta</h2>
+      <p>Controlla lo stato <strong>Consegnato</strong>, chiudi le schede, esci dall’account scolastico, spegni il portatile e riponilo in carica seguendo la procedura del laboratorio. Segnala eventuali anomalie al docente.</p>
+    </section>
+
+    <section class="section reading" aria-labelledby="riepilogo">
+      <p class="eyebrow">In breve</p>
+      <h2 id="riepilogo">Cinque idee da ricostruire</h2>
+      <ul>
+        <li>La RAM è la memoria centrale usata durante il lavoro ed è volatile.</li>
+        <li>SSD e HDD sono memorie di massa: conservano i dati dopo lo spegnimento.</li>
+        <li>Un byte contiene 8 bit; KB, MB, GB e TB misurano capacità crescenti.</li>
+        <li>GB è un’unità decimale; GiB è un’unità binaria.</li>
+        <li>RAM e archiviazione aiutano a leggere una scheda tecnica, ma non descrivono da sole l’intero computer.</li>
+      </ul>
+    </section>
+
+    <nav class="lesson-nav" aria-label="Navigazione tra le lezioni"><a href="../08-tabelle-immagini/index.html">← Lezione 8</a><a href="../../index.html">Indice del percorso</a></nav>
+  </main>
+  <footer class="site-footer"><div class="container"><p><strong>Docente: Prof. Marco Cocciniglia</strong></p><p><strong>Tecnologie informatiche · Classi prime</strong></p><p>Anno scolastico 2026/27 · Istituto Tecnico Archimede</p></div></footer>
+</body>
+</html>
