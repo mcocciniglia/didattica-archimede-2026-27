@@ -99,6 +99,13 @@ Hardware e software; tipologie di dispositivo; CPU, memoria centrale,
 memoria di massa e periferiche; unità di misura; schede tecniche; simulatore
 del modello di Von Neumann.
 
+Le lezioni 3 e 4 utilizzano 4 ore per hardware, software e modello di Von
+Neumann. La lezione 9, “Memorie, capacità e unità di misura”, utilizza altre 2
+ore per RAM, memoria di massa, SSD, HDD, bit, byte e lettura essenziale delle
+schede tecniche. Le 2 ore restanti sono riservate a periferiche e scelta della
+configurazione. L’ordine numerico riflette l’anticipo delle lezioni 5–8 di U3
+e non modifica il monte ore di U1.
+
 ### U2 — Sistema operativo · 4 ore
 
 Interfaccia grafica; finestre; file, estensioni, cartelle, percorsi e ricerca;
@@ -128,11 +135,11 @@ Documenti”, è un approfondimento di circa 60 minuti su tabelle, disposizione
 delle immagini, testo alternativo, fonti e licenze. Questa ora aggiuntiva va
 conteggiata nella pianificazione effettiva di U3. La pianificazione
 dell’attività sulle presentazioni resta aperta e sarà definita in base al
-calendario disponibile. La numerazione delle lezioni 1–4
-resta invariata. Memorie, capacità e periferiche
-saranno riprese successivamente, con numerazione da definire; la presenza delle lezioni nel sito non
-attesta che siano state svolte in classe. L’anticipo non presuppone il
-completamento di U1 o U2 e non modifica il monte ore annuale.
+calendario disponibile. La numerazione delle lezioni 1–4 resta invariata. La
+lezione 9 riprende memorie e capacità; le periferiche saranno affrontate
+successivamente. La presenza delle lezioni nel sito non attesta che siano
+state svolte in classe. L’anticipo non presuppone il completamento di U1 o U2
+e non modifica il monte ore annuale.
 
 ### U4 — Reti e Web · 6 ore
 
@@ -203,9 +210,9 @@ predisposto, correzione guidata e seconda possibilità.
 | 6 · U3 | Rendere leggibile un documento e revisionarlo insieme | Google Documenti, formattazione, commenti e risposte | Guida migliorata e revisione motivata |
 | 7 · U3 | Paragrafi e impaginazione in Google Documenti | Margini, allineamenti, rientri e spaziatura | Racconto impaginato e conclusione personale |
 | 8 · U3 · approfondimento | Tabelle e immagini in Google Documenti · circa 60 minuti | Tabella, disposizione dell’immagine, testo alternativo, fonte e licenza | Copia completata con riepilogo e foto attribuita |
-| U1 · prevista, numero da definire | Memorie e capacità | RAM, massa e unità | Tabella comparativa |
+| 9 · U1 | Memorie, capacità e unità di misura | RAM, memoria di massa, SSD, HDD, bit, byte e schede tecniche | Tabella comparativa motivata |
 | U1 · prevista, numero da definire | Periferiche e scelta | Input/output e configurazione | Scelta motivata |
 
-La lezione 3 utilizza 2 delle 8 ore previste per U1. La verifica iniziale usa
-il margine trasversale; le 4 ore di pausa didattica restano già comprese nelle
-60 ore pianificate.
+Le lezioni 3, 4 e 9 utilizzano 6 delle 8 ore previste per U1. La verifica
+iniziale usa il margine trasversale; le 4 ore di pausa didattica restano già
+comprese nelle 60 ore pianificate.

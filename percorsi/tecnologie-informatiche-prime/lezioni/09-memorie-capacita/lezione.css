@@ -1,0 +1,40 @@
+.memory-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 1.25rem;
+}
+
+.memory-photo {
+  display: flex;
+  flex-direction: column;
+}
+
+.memory-photo img {
+  max-height: 34rem;
+  object-fit: contain;
+  background: #fff;
+}
+
+.memory-photo figcaption {
+  flex: 1;
+}
+
+.hero-actions a.button:not(.secondary) {
+  color: var(--surface);
+}
+
+@media print {
+  .hero-actions,
+  .lesson-nav {
+    display: none;
+  }
+
+  .memory-photo-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .memory-photo {
+    break-inside: avoid;
+    box-shadow: none;
+  }
+}
