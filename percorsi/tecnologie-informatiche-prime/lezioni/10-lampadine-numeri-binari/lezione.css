@@ -1,0 +1,373 @@
+.hero-actions a.button:not(.secondary) {
+  color: var(--surface);
+}
+
+.lesson-figure {
+  margin: 1.5rem 0;
+}
+
+.lesson-figure img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: #f8fafc;
+}
+
+.compact-figure {
+  width: min(100%, 42rem);
+}
+
+.simulator {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 2px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.simulator-controls {
+  display: grid;
+  grid-template-columns: minmax(12rem, 0.7fr) minmax(18rem, 1.3fr);
+  gap: 1rem;
+  align-items: stretch;
+  margin: 1.5rem 0;
+}
+
+.control-field,
+.simulator-controls fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface-soft);
+}
+
+.control-field label,
+.simulator-controls legend {
+  display: block;
+  margin-bottom: 0.55rem;
+  font-weight: 750;
+}
+
+.control-field select {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+
+.check-control {
+  display: flex;
+  gap: 0.65rem;
+  align-items: center;
+  min-height: 2.5rem;
+}
+
+.check-control input {
+  width: 1.25rem;
+  height: 1.25rem;
+  accent-color: var(--accent);
+}
+
+.lamp-panel {
+  display: grid;
+  grid-template-columns: repeat(var(--lamp-count, 3), minmax(5.5rem, 1fr));
+  gap: 0.75rem;
+  margin: 1.25rem 0;
+}
+
+.lamp-button {
+  display: grid;
+  gap: 0.55rem;
+  justify-items: center;
+  min-width: 0;
+  min-height: 9.5rem;
+  padding: 0.8rem 0.45rem;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface-soft);
+  color: var(--text);
+  font: inherit;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.lamp-button:hover {
+  border-color: var(--accent);
+}
+
+.lamp-button[aria-pressed="true"] {
+  border-color: #9a6700;
+  background: #fff8cc;
+  color: #3d2c00;
+}
+
+html[data-theme="dark"] .lamp-button[aria-pressed="true"] {
+  border-color: #ffd45a;
+  background: #423500;
+  color: #fff6cf;
+}
+
+.bulb-icon {
+  position: relative;
+  display: block;
+  width: 3.5rem;
+  height: 3.5rem;
+  border: 0.2rem solid currentColor;
+  border-radius: 50%;
+  background: transparent;
+}
+
+.bulb-icon::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -1.25rem;
+  width: 1.65rem;
+  height: 1.2rem;
+  border: 0.2rem solid currentColor;
+  border-top: 0;
+  border-radius: 0 0 0.35rem 0.35rem;
+  background: var(--surface-soft);
+  transform: translateX(-50%);
+}
+
+.lamp-button[aria-pressed="true"] .bulb-icon {
+  background: #ffd43b;
+  box-shadow: 0 0 0 0.35rem rgb(255 212 59 / 24%), 0 0 1.35rem #ffd43b;
+}
+
+.lamp-button[aria-pressed="true"] .bulb-icon::after {
+  content: "✶";
+  position: absolute;
+  top: -1.2rem;
+  right: -1.25rem;
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.lamp-position {
+  margin-top: 0.75rem;
+  font-size: 0.82rem;
+  font-weight: 650;
+}
+
+.lamp-state {
+  font-variant-numeric: tabular-nums;
+}
+
+.sequence-panel {
+  margin: 1.25rem 0;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface-soft);
+  text-align: center;
+}
+
+.sequence-panel p {
+  margin: 0 0 0.3rem;
+  font-weight: 750;
+}
+
+#bitSequence {
+  display: block;
+  overflow-wrap: anywhere;
+  color: var(--accent);
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: clamp(2rem, 8vw, 4rem);
+  font-weight: 850;
+  letter-spacing: 0.15em;
+  line-height: 1.2;
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.result-card {
+  display: grid;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface-soft);
+  text-align: center;
+}
+
+.result-card span {
+  font-weight: 700;
+}
+
+.result-card strong {
+  color: var(--accent);
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+  font-variant-numeric: tabular-nums;
+}
+
+.simulator-actions {
+  display: flex;
+  justify-content: center;
+  margin: 1rem 0;
+}
+
+.simulator-actions .button {
+  border: 0;
+  color: var(--surface);
+  cursor: pointer;
+  font: inherit;
+}
+
+.keyboard-help,
+.simulator-note,
+.no-script,
+.print-note {
+  margin: 0.75rem 0 0;
+  padding: 0.8rem 1rem;
+  border-left: 0.3rem solid var(--accent);
+  background: var(--surface-soft);
+}
+
+kbd {
+  padding: 0.12em 0.38em;
+  border: 1px solid var(--line);
+  border-bottom-width: 0.18rem;
+  border-radius: 0.25rem;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.9em;
+}
+
+.formula-card {
+  margin: 1.25rem 0;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--line);
+  border-left: 0.35rem solid var(--accent);
+  border-radius: var(--radius-sm);
+  background: var(--surface-soft);
+}
+
+.formula-card p {
+  margin: 0.35rem 0;
+}
+
+.problem-list {
+  display: grid;
+  gap: 0.8rem;
+  padding-left: 1.5rem;
+}
+
+.problem-list li {
+  padding-left: 0.35rem;
+}
+
+.print-note {
+  display: none;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 52rem) {
+  .simulator-controls,
+  .result-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lamp-panel {
+    grid-template-columns: repeat(auto-fit, minmax(5.5rem, 1fr));
+  }
+}
+
+@media (max-width: 60rem) {
+  .site-nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .site-nav a,
+  .theme-toggle {
+    min-width: 0;
+    padding-inline: 0.35rem;
+  }
+
+  .theme-toggle {
+    grid-column: 1 / -1;
+  }
+
+  .hero-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .hero-actions .button {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+@media (max-width: 31rem) {
+
+  .lamp-panel {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lamp-button {
+    min-height: 8.75rem;
+  }
+
+  #bitSequence {
+    letter-spacing: 0.08em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lamp-button,
+  .bulb-icon {
+    transition: none;
+  }
+}
+
+@media print {
+  .hero-actions,
+  .lesson-nav,
+  .simulator-controls,
+  .lamp-panel,
+  .sequence-panel,
+  .result-grid,
+  .simulator-actions,
+  .keyboard-help,
+  .simulator-note,
+  noscript {
+    display: none !important;
+  }
+
+  .simulator {
+    border: 1px solid #000;
+    box-shadow: none;
+  }
+
+  .print-note {
+    display: block;
+    border-color: #000;
+  }
+
+  .lesson-figure,
+  .formula-card,
+  table {
+    break-inside: avoid;
+  }
+}
