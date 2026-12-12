@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lezione 10 per le classi prime: dalle lampadine accese e spente ai bit, alle combinazioni binarie e al byte, con simulatore interattivo.">
+  <title>Lezione 10 — Dalle lampadine ai numeri binari</title>
+  <link rel="stylesheet" href="https://mcocciniglia.github.io/common/assets/style.css">
+  <link rel="stylesheet" href="https://mcocciniglia.github.io/common/assets/theme.css">
+  <link rel="stylesheet" href="../../../../assets/archimede.css">
+  <link rel="stylesheet" href="lezione.css">
+  <script defer src="https://mcocciniglia.github.io/common/assets/theme.js"></script>
+  <script defer src="../../../../assets/archimede.js"></script>
+  <script defer src="simulatore.js"></script>
+  <link rel="icon" href="https://mcocciniglia.github.io/common/assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#contenuto">Vai al contenuto</a>
+  <header class="site-header"><div class="container site-bar">
+    <a class="brand" href="../../../../index.html"><span class="brand-mark" aria-hidden="true">A/27</span><span>Laboratori Archimede</span></a>
+    <nav class="site-nav" aria-label="Navigazione principale"><a href="../../index.html">Percorso</a><a href="#simulatore">Simulatore</a><a href="#attivita-autonoma">Attività</a><button id="themeToggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Cambia tema"><span class="btn-label">Tema</span></button></nav>
+  </div></header>
+
+  <section class="hero"><div class="container">
+    <nav class="breadcrumb" aria-label="Percorso"><a href="../../../../index.html">Home</a><span aria-hidden="true">/</span><a href="../../index.html">Tecnologie informatiche</a><span aria-hidden="true">/</span><span>Lezione 10</span></nav>
+    <p class="eyebrow">Lezione 10 · U1 — Il computer · circa 120 minuti</p>
+    <h1>Dalle lampadine ai numeri binari</h1>
+    <p class="lead">Come possiamo comunicare a distanza il numero di studenti presenti usando soltanto lampadine accese o spente?</p>
+    <div class="meta-list"><span>Classi prime</span><span>Simulatore, quaderno e Google Documenti</span><span>Prerequisito: lezione 9</span><span>Prodotto: previsioni ed elaborato breve</span></div>
+    <div class="hero-actions"><a class="button" href="#problema">Riprendi il problema</a><a class="button secondary" href="#simulatore">Apri il simulatore</a></div>
+  </div></section>
+
+  <main id="contenuto" class="container">
+    <section class="section reading" aria-labelledby="partenza">
+      <p class="eyebrow">Da dove partiamo</p>
+      <h2 id="partenza">Un problema nato nella lezione precedente</h2>
+      <p>Nella <a href="../09-memorie-capacita/index.html">lezione 9</a> bit, byte e capacità sono sembrati molto astratti. Abbiamo allora immaginato due aule lontane: una deve comunicare all’altra quanti studenti sono presenti, ma può usare soltanto alcune lampadine.</p>
+      <p>Ripartiamo da quell’esperienza. Non cercheremo subito una regola di calcolo: prima costruiremo configurazioni, faremo previsioni e osserveremo che cosa cambia quando aggiungiamo una lampadina.</p>
+      <figure class="lesson-figure">
+        <img src="img/comunicare-con-lampadine.svg" width="960" height="320" alt="Schema: un mittente sceglie quali lampadine accendere e un destinatario osserva la sequenza per ricavare il messaggio.">
+        <figcaption>Il messaggio viaggia come una configurazione di lampadine. Mittente e destinatario devono attribuirle lo stesso significato.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section" aria-labelledby="obiettivi">
+      <p class="eyebrow">Al termine</p>
+      <h2 id="obiettivi">Che cosa saprai fare</h2>
+      <div class="card-grid">
+        <article class="card"><h3>Prevedere</h3><p>Determinare quante configurazioni sono possibili con un dato numero di lampadine o bit.</p></article>
+        <article class="card"><h3>Distinguere</h3><p>Separare il numero delle combinazioni dal massimo intero non negativo rappresentabile.</p></article>
+        <article class="card"><h3>Motivare</h3><p>Spiegare quanti bit servono per distinguere una quantità di informazioni.</p></article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="tempi">
+      <p class="eyebrow">Organizzazione</p>
+      <h2 id="tempi">Tempi di lavoro</h2>
+      <div class="table-wrap"><table>
+        <caption>Distribuzione dei 120 minuti</caption>
+        <thead><tr><th scope="col">Fase</th><th scope="col">Durata</th><th scope="col">Attività</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Avvio tecnico</th><td>10 min</td><td>Postazione, account e materiali.</td></tr>
+          <tr><th scope="row">Ripresa dell’esperienza</th><td>20 min</td><td>Problema delle lampadine e prime previsioni.</td></tr>
+          <tr><th scope="row">Sperimentazione guidata</th><td>35 min</td><td>Configurazioni con una, due e tre lampadine e simulatore.</td></tr>
+          <tr><th scope="row">Attività autonoma</th><td>35 min</td><td>Problemi sul quaderno ed elaborato in Google Documenti.</td></tr>
+          <tr><th scope="row">Confronto e consegna</th><td>10 min</td><td>Riepilogo, controllo e consegna in Classroom.</td></tr>
+          <tr><th scope="row">Chiusura tecnica</th><td>10 min</td><td>Drive, disconnessione, spegnimento e riconsegna.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section id="problema" class="section reading" aria-labelledby="titolo-problema">
+      <p class="eyebrow">Osserva</p>
+      <h2 id="titolo-problema">Una lampadina, due possibilità</h2>
+      <p>Una lampadina può trovarsi in due stati riconoscibili: <strong>spenta</strong> oppure <strong>accesa</strong>. Possiamo scrivere questi due stati con i simboli <strong>0</strong> e <strong>1</strong>. Non sono ancora il numero degli studenti: sono i simboli scelti per descrivere lo stato.</p>
+      <figure class="lesson-figure compact-figure">
+        <img src="img/lampadina-accesa-spenta.svg" width="800" height="300" alt="Confronto tra una lampadina spenta associata al bit 0 e una lampadina accesa associata al bit 1.">
+        <figcaption>La forma, il simbolo e l’etichetta distinguono i due stati anche senza affidarsi soltanto al colore.</figcaption>
+      </figure>
+      <aside class="callout"><span class="callout-icon" aria-hidden="true">i</span><div><h3>Parole nuove e parole da riprendere</h3><ul>
+        <li><strong>Bit:</strong> una cifra binaria che può assumere uno di due valori, 0 oppure 1.</li>
+        <li><strong>Configurazione:</strong> una precisa disposizione degli stati, per esempio <code>010</code>.</li>
+        <li><strong>Convenzione:</strong> una regola condivisa che assegna un significato alle configurazioni.</li>
+        <li><strong>Byte:</strong> un gruppo di 8 bit.</li>
+      </ul></div></aside>
+      <p><strong>Domanda di controllo:</strong> con una lampadina puoi distinguere tre messaggi diversi? Motiva la risposta descrivendo tutti gli stati disponibili.</p>
+    </section>
+
+    <section id="attivita-guidata" class="section reading" aria-labelledby="titolo-guidata">
+      <p class="eyebrow">Sperimentazione guidata · 35 minuti</p>
+      <h2 id="titolo-guidata">Prevedi, elenca, verifica</h2>
+      <p>Lavora prima sul quaderno. Il simulatore servirà a controllare le ipotesi, non a sostituirle.</p>
+      <ol class="steps">
+        <li><strong>Una lampadina.</strong><p>Prevedi quante configurazioni puoi ottenere e disegnale tutte.</p></li>
+        <li><strong>Due lampadine.</strong><p>Aggiungi una seconda lampadina. Elenca le configurazioni senza ripetizioni e spiega perché <code>01</code> e <code>10</code> sono messaggi differenti, anche se hanno entrambe una sola lampadina accesa.</p></li>
+        <li><strong>Tre lampadine.</strong><p>Prevedi il totale e cerca una strategia sistematica per non dimenticare nessuna configurazione.</p></li>
+        <li><strong>Controllo.</strong><p>Riproduci gli elenchi nel simulatore. Solo dopo la previsione attiva l’opzione che mostra il totale delle combinazioni.</p></li>
+      </ol>
+      <aside class="callout warning"><span class="callout-icon" aria-hidden="true">!</span><div><h3>L’ordine comunica</h3><p>Le sequenze <code>01</code> e <code>10</code> non coincidono: cambia la posizione della lampadina accesa. Per attribuire loro numeri o altri significati serve una convenzione conosciuta sia dal mittente sia dal destinatario.</p></div></aside>
+    </section>
+
+    <section id="simulatore" class="section simulator" aria-labelledby="titolo-simulatore">
+      <p class="eyebrow">Laboratorio interattivo</p>
+      <h2 id="titolo-simulatore">Banco di prova delle lampadine</h2>
+      <p>Seleziona da 1 a 8 lampadine, accendile o spegnile e osserva la sequenza di bit. I risultati numerici sono nascosti all’inizio: formulare un’ipotesi viene prima del controllo.</p>
+
+      <div class="simulator-controls">
+        <div class="control-field">
+          <label for="lampCount">Numero di lampadine</label>
+          <select id="lampCount" name="lampCount">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3" selected>3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+          </select>
+        </div>
+        <fieldset>
+          <legend>Risultati da mostrare</legend>
+          <label class="check-control"><input id="showCombinations" type="checkbox"> Totale delle combinazioni</label>
+          <label class="check-control"><input id="showDecimal" type="checkbox"> Numero decimale associato</label>
+        </fieldset>
+      </div>
+
+      <div id="lampPanel" class="lamp-panel" aria-label="Lampadine interattive"></div>
+      <div class="sequence-panel" aria-live="polite">
+        <p>Sequenza di bit</p>
+        <output id="bitSequence" for="lampCount">000</output>
+      </div>
+      <div class="result-grid">
+        <p id="combinationResult" class="result-card" hidden><span>Configurazioni possibili</span><strong id="combinationValue">8</strong></p>
+        <p id="decimalResult" class="result-card" hidden><span>Numero decimale associato</span><strong id="decimalValue">0</strong></p>
+      </div>
+      <div class="simulator-actions"><button id="clearLamps" class="button" type="button">Spegni tutte</button></div>
+      <p class="keyboard-help">Con la tastiera: usa <kbd>Tab</kbd> per raggiungere una lampadina e <kbd>Invio</kbd> o <kbd>Spazio</kbd> per cambiarne lo stato.</p>
+      <p class="simulator-note">Il numero decimale usa la convenzione binaria abituale. In questa lezione osserviamo il risultato; nella prossima spiegheremo il ruolo delle posizioni e il procedimento di conversione.</p>
+      <p class="print-note">Il simulatore interattivo è disponibile nella versione a schermo della lezione.</p>
+      <noscript><p class="no-script">Per usare il simulatore occorre attivare JavaScript. Le spiegazioni, le immagini e le attività della lezione restano disponibili.</p></noscript>
+    </section>
+
+    <section class="section reading" aria-labelledby="schema-tre-bit">
+      <p class="eyebrow">Controllo visivo</p>
+      <h2 id="schema-tre-bit">Le otto configurazioni con tre lampadine</h2>
+      <p>Una strategia ordinata permette di costruire tutte le sequenze senza salti: si parte da <code>000</code> e si modifica la configurazione seguendo sempre la stessa regola. Per ora osserva l’elenco; il meccanismo delle posizioni sarà studiato nella prossima lezione.</p>
+      <figure class="lesson-figure">
+        <img src="img/otto-configurazioni-tre-bit.svg" width="960" height="560" alt="Le otto sequenze possibili con tre lampadine: 000, 001, 010, 011, 100, 101, 110 e 111; ogni 0 è una lampadina spenta e ogni 1 una lampadina accesa.">
+        <figcaption>Con tre lampadine ogni configurazione compare una sola volta: quattro iniziano con 0 e quattro con 1.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section reading" aria-labelledby="raddoppio">
+      <p class="eyebrow">Dall’osservazione alla regola</p>
+      <h2 id="raddoppio">Ogni nuovo bit raddoppia le possibilità</h2>
+      <p>Quando aggiungi una lampadina, ogni configurazione già costruita può essere accompagnata da un nuovo stato: 0 oppure 1. Per questo il numero delle configurazioni raddoppia.</p>
+      <div class="table-wrap"><table>
+        <caption>Configurazioni e massimo intero non negativo rappresentabile</caption>
+        <thead><tr><th scope="col">Numero di bit</th><th scope="col">Configurazioni</th><th scope="col">Massimo intero non negativo</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">1</th><td>2</td><td>1</td></tr>
+          <tr><th scope="row">2</th><td>4</td><td>3</td></tr>
+          <tr><th scope="row">3</th><td>8</td><td>7</td></tr>
+          <tr><th scope="row">4</th><td>16</td><td>15</td></tr>
+          <tr><th scope="row">5</th><td>32</td><td>31</td></tr>
+        </tbody>
+      </table></div>
+      <div class="formula-card"><p><strong>Con <var>n</var> bit otteniamo 2<sup><var>n</var></sup> configurazioni.</strong></p><p>Se una configurazione rappresenta lo zero, il massimo intero non negativo è una unità in meno: 2<sup><var>n</var></sup> − 1.</p></div>
+      <p>Con 5 bit esistono 32 configurazioni, ma il massimo intero non negativo rappresentabile è 31, perché la prima configurazione corrisponde a 0. <strong>Numero delle configurazioni</strong> e <strong>numero più grande</strong> non sono la stessa cosa.</p>
+    </section>
+
+    <section class="section reading" aria-labelledby="elettronica-byte">
+      <p class="eyebrow">Dal modello ai computer</p>
+      <h2 id="elettronica-byte">Perché due stati e che cosa permette un byte</h2>
+      <p>Il sistema binario nasce come idea matematica: i numeri possono essere scritti usando soltanto due cifre. I computer elettronici sono arrivati molto dopo e hanno adottato questa idea perché i circuiti possono distinguere con affidabilità due intervalli di stato, per esempio tensione bassa e tensione alta. Anche in presenza di piccole variazioni, è più semplice decidere a quale dei due stati appartiene un segnale.</p>
+      <p>I dispositivi digitali usano quindi <strong>prevalentemente due stati logici</strong>, rappresentati con 0 e 1. Questa scelta tecnica non ha creato la matematica binaria: l’ha resa adatta alla costruzione di circuiti e memorie.</p>
+      <p>Un <strong>byte</strong> riunisce 8 bit. Applicando il raddoppio osservato puoi determinare quante configurazioni permette. Una configurazione, da sola, non dice se rappresenta un numero, un carattere o un colore: il significato dipende dalla convenzione usata.</p>
+    </section>
+
+    <section id="attivita-autonoma" class="section" aria-labelledby="titolo-autonoma">
+      <p class="eyebrow">Ora prova tu · 35 minuti</p>
+      <h2 id="titolo-autonoma">Quanti bit servono?</h2>
+      <p>Svolgi prima una riflessione individuale sul quaderno. Per ogni problema scrivi <strong>previsione, ragionamento e motivazione</strong>. Non serve elencare tutte le configurazioni quando sono 32 o 256.</p>
+      <ol class="problem-list">
+        <li>Vuoi comunicare il numero di studenti presenti in una classe di 27 alunni, compreso il caso in cui non sia presente nessuno. Quante lampadine servono?</li>
+        <li>Devi identificare 20 armadietti con codici binari tutti diversi. Quanti bit servono?</li>
+        <li>Vuoi distinguere i sette giorni della settimana. Quanti bit sono sufficienti?</li>
+        <li>Devi rappresentare 32 informazioni differenti. Qual è il numero minimo di bit?</li>
+        <li>Quante configurazioni permette un byte? Spiega come ricavi il risultato senza elencarle.</li>
+      </ol>
+      <p>Confronta poi il ragionamento con un compagno e usa il simulatore per controllare i soli totali. Se le risposte non coincidono, cercate il primo passaggio in cui avete seguito strade diverse.</p>
+      <details><summary>Aiuto 1 — confronta con una soglia</summary><p>Cerca il primo numero di bit che produce almeno tante configurazioni quante sono le informazioni da distinguere.</p></details>
+      <details><summary>Aiuto 2 — conta anche lo zero quando serve</summary><p>Se devi comunicare un numero di presenti, chiediti quanti risultati diversi sono possibili partendo da nessun presente.</p></details>
+    </section>
+
+    <section id="consegna" class="section reading" aria-labelledby="titolo-consegna">
+      <p class="eyebrow">Confronto e consegna · 10 minuti</p>
+      <h2 id="titolo-consegna">Dal quaderno a Google Documenti</h2>
+      <p>Crea nella cartella <code>Tecnologie informatiche</code> di Drive un Documento Google chiamato <code>Cognome_<wbr>Nome_<wbr>Classe_<wbr>L10_<wbr>Binario</code>. Riporta per ciascun problema la previsione iniziale, il ragionamento corretto dopo il confronto e una motivazione in una o due frasi.</p>
+      <ul>
+        <li>Hai risposto a tutti e cinque i problemi senza limitarti al solo numero finale.</li>
+        <li>Hai distinto il totale delle configurazioni dal massimo intero rappresentabile.</li>
+        <li>Hai indicato quando stai contando anche il caso zero.</li>
+        <li>Hai usato in modo coerente le parole bit, configurazione, convenzione e byte.</li>
+        <li>Il file ha il nome richiesto, si trova nella cartella corretta ed è allegato al compito giusto.</li>
+      </ul>
+      <p>Consegna il documento in Classroom e controlla lo stato <strong>Consegnato</strong>. La pagina pubblica non contiene le soluzioni dell’attività autonoma: il confronto riguarda il ragionamento, non la copiatura di un risultato.</p>
+    </section>
+
+    <section class="section reading" aria-labelledby="errori">
+      <p class="eyebrow">Controlla</p>
+      <h2 id="errori">Errori da riconoscere</h2>
+      <ul>
+        <li><strong>«Con 4 bit il numero massimo è 16».</strong> Le configurazioni sono 16, ma una di esse rappresenta 0.</li>
+        <li><strong>«01 e 10 sono uguali perché hanno un solo 1».</strong> L’ordine delle posizioni rende diverse le due sequenze.</li>
+        <li><strong>«Un bit è una lampadina».</strong> La lampadina è un modello concreto; il bit è l’informazione a due valori.</li>
+        <li><strong>«Una sequenza ha sempre lo stesso significato».</strong> Il significato dipende dalla convenzione condivisa.</li>
+      </ul>
+    </section>
+
+    <section class="section reading" aria-labelledby="chiusura">
+      <p class="eyebrow">Chiusura tecnica · 10 minuti</p>
+      <h2 id="chiusura">Lascia la postazione pronta</h2>
+      <p>Controlla la consegna, chiudi le schede, esci dall’account scolastico, spegni il portatile e riponilo in carica seguendo la procedura del laboratorio. Segnala eventuali anomalie al docente.</p>
+    </section>
+
+    <section class="section reading" aria-labelledby="riepilogo">
+      <p class="eyebrow">In breve</p>
+      <h2 id="riepilogo">Cinque idee da ricostruire</h2>
+      <ul>
+        <li>Un bit può assumere due valori, rappresentati con 0 e 1.</li>
+        <li>Ogni bit aggiunto raddoppia il numero delle configurazioni.</li>
+        <li>Con <var>n</var> bit si ottengono 2<sup><var>n</var></sup> configurazioni.</li>
+        <li>Se si parte da 0, il massimo intero non negativo è 2<sup><var>n</var></sup> − 1.</li>
+        <li>Un byte contiene 8 bit; il numero delle sue configurazioni si ricava con la stessa regola.</li>
+      </ul>
+      <p>Nella prossima lezione scopriremo come le posizioni danno un valore alle cifre e come passare in modo sistematico tra numeri binari e decimali.</p>
+    </section>
+
+    <nav class="lesson-nav" aria-label="Navigazione tra le lezioni"><a href="../09-memorie-capacita/index.html">← Lezione 9</a><a href="../../index.html">Indice del percorso</a></nav>
+  </main>
+  <footer class="site-footer"><div class="container"><p><strong>Docente: Prof. Marco Cocciniglia</strong></p><p><strong>Tecnologie informatiche · Classi prime</strong></p><p>Anno scolastico 2026/27 · Istituto Tecnico Archimede</p></div></footer>
+</body>
+</html>

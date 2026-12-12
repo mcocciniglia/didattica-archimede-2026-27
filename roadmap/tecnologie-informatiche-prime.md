@@ -5,8 +5,8 @@ Anno scolastico 2026/27 · 2 ore settimanali · laboratorio con carrellini
 ## Quadro orario
 
 - 66 ore nominali;
-- 60 ore pianificate;
-- 6 ore flessibili;
+- 62 ore pianificate;
+- 4 ore flessibili;
 - un incontro settimanale da 2 ore.
 
 Il percorso privilegia poche competenze stabili e molta pratica. Ogni
@@ -67,7 +67,7 @@ Lo studente impara a:
 | Periodo | Ore | Unità | Attività | Evidenza |
 | --- | ---: | --- | --- | --- |
 | Settembre | 4 | U0 Lezione zero | Cloud, Drive, account; ergonomia e sicurezza | Cartella e checklist |
-| Settembre–ottobre | 8 | U1 Il computer | Hardware, software, Von Neumann, CPU, memoria e periferiche | Scheda tecnica e simulazione |
+| Settembre–ottobre | 10 | U1 Il computer | Hardware, software, Von Neumann, CPU, memoria, rappresentazione binaria e periferiche | Scheda tecnica e simulazione |
 | Ottobre | 4 | U2 Sistema operativo | Finestre, estensioni, cartelle, ricerca, compressione, locale/cloud | Archivio ordinato e compresso |
 | Ottobre–novembre | 6 | U3 Documenti e presentazioni | Struttura, formattazione, immagini, link e collaborazione | Documento e tre slide |
 | Novembre–dicembre | 6 | U4 Reti e Web | Rete, Internet, browser, URL, comunicazione e rischi | Mappa dei servizi e quiz |
@@ -75,7 +75,7 @@ Lo studente impara a:
 | Febbraio | 4 | Pausa didattica | Recupero su file, documenti e fogli | Micro-prova con seconda possibilità |
 | Marzo–maggio | 12 | U6 Algoritmi | Problema, dati, diagrammi, sequenza e selezione | Algoritmi eseguibili |
 | Maggio | 4 | U7 Progetto finale | Analisi, foglio di calcolo e algoritmo | Prodotto e breve difesa |
-| Trasversale | 6 | Margine | Test, verifiche, imprevisti e consolidamento | Tenuta del percorso |
+| Trasversale | 4 | Margine | Test, verifiche, imprevisti e consolidamento | Tenuta del percorso |
 
 ## Struttura dell'incontro da due ore
 
@@ -93,7 +93,7 @@ salvare e riconsegnare.
 
 ## Dettaglio delle unità
 
-### U1 — Il computer · 8 ore
+### U1 — Il computer · 10 ore
 
 Hardware e software; tipologie di dispositivo; CPU, memoria centrale,
 memoria di massa e periferiche; unità di misura; schede tecniche; simulatore
@@ -102,9 +102,13 @@ del modello di Von Neumann.
 Le lezioni 3 e 4 utilizzano 4 ore per hardware, software e modello di Von
 Neumann. La lezione 9, “Memorie, capacità e unità di misura”, utilizza altre 2
 ore per RAM, memoria di massa, SSD, HDD, bit, byte e lettura essenziale delle
-schede tecniche. Le 2 ore restanti sono riservate a periferiche e scelta della
-configurazione. L’ordine numerico riflette l’anticipo delle lezioni 5–8 di U3
-e non modifica il monte ore di U1.
+schede tecniche. Durante questo incontro bit, byte e capacità sono risultati
+troppo astratti: la lezione 10, “Dalle lampadine ai numeri binari”, dedica 2
+ore al consolidamento attraverso stati acceso/spento, combinazioni e un
+simulatore interattivo. Queste 2 ore sono trasferite dal margine flessibile a
+U1. Le 2 ore su periferiche e scelta della configurazione restano
+pianificate. L’ordine numerico riflette l’anticipo delle lezioni 5–8 di U3 e
+non coincide con l’ordine delle unità.
 
 ### U2 — Sistema operativo · 4 ore
 
@@ -136,10 +140,11 @@ delle immagini, testo alternativo, fonti e licenze. Questa ora aggiuntiva va
 conteggiata nella pianificazione effettiva di U3. La pianificazione
 dell’attività sulle presentazioni resta aperta e sarà definita in base al
 calendario disponibile. La numerazione delle lezioni 1–4 resta invariata. La
-lezione 9 riprende memorie e capacità; le periferiche saranno affrontate
-successivamente. La presenza delle lezioni nel sito non attesta che siano
-state svolte in classe. L’anticipo non presuppone il completamento di U1 o U2
-e non modifica il monte ore annuale.
+lezione 9 riprende memorie e capacità; la lezione 10 consolida bit, byte e
+combinazioni binarie. Gli aspetti di memorie non ancora consolidati e le
+periferiche saranno ripresi successivamente. La presenza delle lezioni nel
+sito non attesta che siano state svolte in classe. L’anticipo non presuppone
+il completamento di U1 o U2 e non modifica il monte ore annuale.
 
 ### U4 — Reti e Web · 6 ore
 
@@ -211,8 +216,11 @@ predisposto, correzione guidata e seconda possibilità.
 | 7 · U3 | Paragrafi e impaginazione in Google Documenti | Margini, allineamenti, rientri e spaziatura | Racconto impaginato e conclusione personale |
 | 8 · U3 · approfondimento | Tabelle e immagini in Google Documenti · circa 60 minuti | Tabella, disposizione dell’immagine, testo alternativo, fonte e licenza | Copia completata con riepilogo e foto attribuita |
 | 9 · U1 | Memorie, capacità e unità di misura | RAM, memoria di massa, SSD, HDD, bit, byte e schede tecniche | Tabella comparativa motivata |
+| 10 · U1 | Dalle lampadine ai numeri binari | Stati acceso/spento, bit, combinazioni, simulatore e byte | Previsioni motivate ed elaborato breve |
 | U1 · prevista, numero da definire | Periferiche e scelta | Input/output e configurazione | Scelta motivata |
 
-Le lezioni 3, 4 e 9 utilizzano 6 delle 8 ore previste per U1. La verifica
-iniziale usa il margine trasversale; le 4 ore di pausa didattica restano già
-comprese nelle 60 ore pianificate.
+Le lezioni 3, 4, 9 e 10 utilizzano 8 delle 10 ore ora previste per U1. Le 2
+ore aggiunte per la lezione 10 provengono dal margine trasversale; le 2 ore
+restanti di U1 rimangono destinate a periferiche e scelta della
+configurazione. La verifica iniziale usa il margine trasversale; le 4 ore di
+pausa didattica restano già comprese nelle 62 ore pianificate.

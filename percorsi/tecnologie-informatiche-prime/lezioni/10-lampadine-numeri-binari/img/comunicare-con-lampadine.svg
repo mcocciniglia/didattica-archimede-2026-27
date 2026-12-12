@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" role="img" aria-labelledby="title desc">
+  <title id="title">Comunicare un numero con le lampadine</title>
+  <desc id="desc">Un mittente sceglie una configurazione di cinque lampadine. Un destinatario osserva la sequenza e interpreta il messaggio secondo una convenzione condivisa.</desc>
+  <rect width="960" height="320" rx="24" fill="#f8fafc"/>
+  <path d="M224 160H350M610 160H736" fill="none" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
+  <path d="m336 146 20 14-20 14M722 146l20 14-20 14" fill="none" stroke="#475569" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <circle cx="140" cy="108" r="34" fill="#dbeafe" stroke="#1e3a8a" stroke-width="5"/>
+  <path d="M82 242c4-56 30-88 58-88s54 32 58 88" fill="#dbeafe" stroke="#1e3a8a" stroke-width="5"/>
+  <rect x="55" y="242" width="170" height="40" rx="12" fill="#1e3a8a"/>
+  <text x="140" y="269" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">MITTENTE</text>
+
+  <rect x="356" y="76" width="248" height="168" rx="20" fill="#ffffff" stroke="#334155" stroke-width="4"/>
+  <text x="480" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#0f172a">CONFIGURAZIONE</text>
+  <g stroke="#334155" stroke-width="4">
+    <g transform="translate(390 0)"><circle cx="0" cy="166" r="24" fill="#ffd43b"/><path d="M-11 190h22v18h-22z" fill="#94a3b8"/><text x="0" y="234" text-anchor="middle" font-family="monospace" font-size="22" fill="#0f172a" stroke="none">1</text></g>
+    <g transform="translate(435 0)"><circle cx="0" cy="166" r="24" fill="#e2e8f0"/><path d="M-11 190h22v18h-22z" fill="#94a3b8"/><text x="0" y="234" text-anchor="middle" font-family="monospace" font-size="22" fill="#0f172a" stroke="none">0</text></g>
+    <g transform="translate(480 0)"><circle cx="0" cy="166" r="24" fill="#ffd43b"/><path d="M-11 190h22v18h-22z" fill="#94a3b8"/><text x="0" y="234" text-anchor="middle" font-family="monospace" font-size="22" fill="#0f172a" stroke="none">1</text></g>
+    <g transform="translate(525 0)"><circle cx="0" cy="166" r="24" fill="#ffd43b"/><path d="M-11 190h22v18h-22z" fill="#94a3b8"/><text x="0" y="234" text-anchor="middle" font-family="monospace" font-size="22" fill="#0f172a" stroke="none">1</text></g>
+    <g transform="translate(570 0)"><circle cx="0" cy="166" r="24" fill="#e2e8f0"/><path d="M-11 190h22v18h-22z" fill="#94a3b8"/><text x="0" y="234" text-anchor="middle" font-family="monospace" font-size="22" fill="#0f172a" stroke="none">0</text></g>
+  </g>
+
+  <circle cx="820" cy="108" r="34" fill="#dcfce7" stroke="#14532d" stroke-width="5"/>
+  <path d="M762 242c4-56 30-88 58-88s54 32 58 88" fill="#dcfce7" stroke="#14532d" stroke-width="5"/>
+  <rect x="735" y="242" width="170" height="40" rx="12" fill="#14532d"/>
+  <text x="820" y="269" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">DESTINATARIO</text>
+  <text x="480" y="298" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#334155">Stessa configurazione + stessa convenzione = stesso messaggio</text>
+</svg>
