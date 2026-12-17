@@ -825,6 +825,8 @@ html[data-theme="dark"] .button.secondary {
     box-shadow: none;
   }
 
+  .card,
+  .callout,
   .presentation-step,
   .infographic {
     break-inside: avoid;
