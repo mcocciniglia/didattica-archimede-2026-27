@@ -694,6 +694,14 @@ html[data-theme="dark"] .callout.success {
   background: var(--success-soft) !important;
 }
 
+html[data-theme="dark"] .button {
+  color: var(--bg) !important;
+}
+
+html[data-theme="dark"] .button.secondary {
+  color: var(--text) !important;
+}
+
 .error-code {
   margin: 0;
   color: var(--accent);
