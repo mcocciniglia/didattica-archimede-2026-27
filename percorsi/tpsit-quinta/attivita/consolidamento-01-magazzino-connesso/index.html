@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Attività individuale di consolidamento per TPSIT quinta: analizzare, progettare, realizzare e collaudare un servizio di consultazione per un magazzino.">
+  <title>Attività di consolidamento 01 — Il magazzino connesso</title>
+  <link rel="stylesheet" href="https://mcocciniglia.github.io/common/assets/style.css">
+  <link rel="stylesheet" href="https://mcocciniglia.github.io/common/assets/theme.css">
+  <link rel="stylesheet" href="../../../../assets/archimede.css">
+  <script defer src="https://mcocciniglia.github.io/common/assets/theme.js"></script>
+  <script src="../../../../assets/archimede.js" defer></script>
+  <link rel="icon" href="https://mcocciniglia.github.io/common/assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#contenuto">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="container site-bar">
+      <a class="brand" href="../../../../index.html"><span class="brand-mark" aria-hidden="true">A/27</span><span>Laboratori Archimede</span></a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a href="../../index.html">Percorso</a>
+        <button id="themeToggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Cambia tema"><span class="btn-label">Tema</span></button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero"><div class="container">
+    <nav class="breadcrumb" aria-label="Percorso"><a href="../../../../index.html">Home</a><span aria-hidden="true">/</span><a href="../../index.html">TPSIT quinta</a><span aria-hidden="true">/</span><span>Consolidamento 01</span></nav>
+    <p class="eyebrow">Consolidamento 01 · Pausa didattica</p>
+    <h1>Il magazzino connesso</h1>
+    <p class="lead">Dal problema alla soluzione informatica</p>
+    <div class="meta-list"><span>Classe 5ª F</span><span>Durata: 2 ore</span><span>Attività individuale</span><span>Python 3 e più terminali</span><span>Prerequisito: lezioni fino alla 2.4</span></div>
+    <div class="hero-actions"><a class="button" href="#consegna">Leggi la consegna</a><a class="button secondary" href="#collaudo">Vai al collaudo</a></div>
+  </div></section>
+
+  <main id="contenuto" class="container">
+    <aside class="callout"><span class="callout-icon" aria-hidden="true">i</span><div>
+      <p class="eyebrow">Metodo di lavoro</p>
+      <h2>Parti dal problema</h2>
+      <blockquote><p>«Un informatico non parte dallo strumento, ma dal problema. Analizza una necessità, individua i requisiti, progetta una soluzione, sceglie gli strumenti tecnologici più adatti e verifica che la soluzione funzioni realmente.»</p></blockquote>
+      <p>Non devi riprodurre un programma già studiato. Devi usare in autonomia le conoscenze acquisite per costruire e verificare una soluzione adatta al problema.</p>
+    </div></aside>
+
+    <section class="section reading" aria-labelledby="scenario">
+      <p class="eyebrow">Scenario</p>
+      <h2 id="scenario">Un servizio centralizzato per i tecnici</h2>
+      <p>Un’azienda che offre assistenza e manutenzione informatica conserva componenti elettronici e ricambi in un magazzino. I tecnici lavorano in postazioni diverse e devono conoscere rapidamente disponibilità e posizione dei componenti.</p>
+      <p>L’azienda vuole un servizio informatico centralizzato, consultabile da più tecnici contemporaneamente. Durante l’esecuzione i dati non cambiano.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="dati-magazzino">
+        <table>
+          <caption id="dati-magazzino">Dati del magazzino</caption>
+          <thead><tr><th scope="col">Codice</th><th scope="col">Descrizione</th><th scope="col">Quantità</th><th scope="col">Scaffale</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">P101</th><td>SSD</td><td>12</td><td>A3</td></tr>
+            <tr><th scope="row">P102</th><td>RAM</td><td>8</td><td>B2</td></tr>
+            <tr><th scope="row">P103</th><td>Alimentatore</td><td>5</td><td>C1</td></tr>
+            <tr><th scope="row">P104</th><td>Cavo HDMI</td><td>24</td><td>D4</td></tr>
+            <tr><th scope="row">P105</th><td>Scheda di rete</td><td>0</td><td>A2</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="consegna" class="section" aria-labelledby="requisiti">
+      <p class="eyebrow">Consegna</p>
+      <h2 id="requisiti">Che cosa deve permettere il sistema</h2>
+      <div class="card-grid">
+        <article class="card"><h3>Consultare</h3><p>Il tecnico si collega al servizio, cerca un prodotto conoscendone il codice e riceve descrizione, quantità disponibile e scaffale.</p></article>
+        <article class="card"><h3>Continuare il dialogo</h3><p>Il tecnico può effettuare più interrogazioni sulla stessa connessione e poi terminare la propria sessione.</p></article>
+        <article class="card"><h3>Gestire i casi previsti</h3><p>Il sistema segnala un codice inesistente e distingue correttamente un prodotto con quantità pari a zero.</p></article>
+        <article class="card"><h3>Servire più tecnici</h3><p>Più tecnici possono lavorare contemporaneamente. Un tecnico collegato ma inattivo non deve bloccare gli altri.</p></article>
+      </div>
+      <aside class="callout warning"><span class="callout-icon" aria-hidden="true">!</span><div><h3>Confini dell’attività</h3><p>Non servono database o interfacce grafiche. Non sono richiesti gli argomenti successivi alla lezione 2.4. I dati restano invariati durante l’esecuzione.</p></div></aside>
+    </section>
+
+    <section class="section reading" aria-labelledby="fase-1">
+      <p class="eyebrow">Fase 1 · Analisi e progettazione</p>
+      <h2 id="fase-1">Progetta prima di programmare</h2>
+      <p>Prima di scrivere codice, compila individualmente il modulo Google «Il magazzino connesso: analisi e progettazione», disponibile nel materiale dell’attività pubblicato dal docente.</p>
+      <p>Hai 15–20 minuti indicativi per analizzare lo scenario, motivare le tue scelte e definire il protocollo applicativo. Ogni messaggio deve terminare con il carattere di fine riga <code>\n</code>, usato come delimitatore. Se non sai rispondere, indica la difficoltà incontrata.</p>
+      <aside class="callout"><span class="callout-icon" aria-hidden="true">i</span><div><h3>Prima il progetto, poi il codice</h3><p>Invia il modulo prima di iniziare la realizzazione. Se durante il lavoro scopri che una scelta va modificata, annota nella consegna finale che cosa hai cambiato e perché.</p></div></aside>
+    </section>
+
+    <section class="section reading" aria-labelledby="fase-2">
+      <p class="eyebrow">Fase 2 · Realizzazione</p>
+      <h2 id="fase-2">Costruisci la soluzione in Python</h2>
+      <ol class="steps">
+        <li><strong>Realizza i programmi progettati.</strong><p>Usa le conoscenze delle lezioni precedenti e le scelte motivate nel tuo progetto.</p></li>
+        <li><strong>Lavora su localhost.</strong><p>Avvia il sistema in più terminali sullo stesso computer: uno per il servizio e gli altri per i tecnici.</p></li>
+        <li><strong>Confronta codice e progetto.</strong><p>Controlla che il comportamento dei programmi rispetti il protocollo scritto nella fase 1.</p></li>
+      </ol>
+      <p>Puoi consultare le lezioni e i programmi già realizzati. Non usare strumenti di intelligenza artificiale generativa per produrre la soluzione.</p>
+    </section>
+
+    <section id="collaudo" class="section" aria-labelledby="fase-3">
+      <p class="eyebrow">Fase 3 · Collaudo</p>
+      <h2 id="fase-3">Prova il sistema e registra ciò che osservi</h2>
+      <p>Esegui prima i test da 1 a 7; se hai tempo, affronta anche i test 8 e 9. Copia la tabella in un documento o in un file di testo. Compila le colonne <strong>Esito</strong> e <strong>Osservazioni</strong>: non limitarti a scrivere “funziona”, ma annota il risultato osservato o l’errore incontrato.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="piano-collaudo">
+        <table>
+          <caption id="piano-collaudo">Piano di collaudo del magazzino connesso</caption>
+          <thead><tr><th scope="col">Numero del test</th><th scope="col">Situazione da verificare</th><th scope="col">Esito</th><th scope="col">Osservazioni</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1</th><td>Ricerca di un prodotto esistente.</td><td></td><td></td></tr>
+            <tr><th scope="row">2</th><td>Ricerca di un codice inesistente.</td><td></td><td></td></tr>
+            <tr><th scope="row">3</th><td>Ricerca di un prodotto con disponibilità pari a zero.</td><td></td><td></td></tr>
+            <tr><th scope="row">4</th><td>Più interrogazioni sulla stessa connessione.</td><td></td><td></td></tr>
+            <tr><th scope="row">5</th><td>Due tecnici collegati contemporaneamente.</td><td></td><td></td></tr>
+            <tr><th scope="row">6</th><td>Un tecnico inattivo mentre un altro effettua una ricerca.</td><td></td><td></td></tr>
+            <tr><th scope="row">7</th><td>Chiusura della sessione di un tecnico senza interrompere il servizio.</td><td></td><td></td></tr>
+            <tr><th scope="row">8</th><td>Invio di due richieste complete in un’unica operazione di invio.</td><td></td><td></td></tr>
+            <tr><th scope="row">9</th><td>Invio di una richiesta suddivisa in più operazioni di invio.</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <aside class="callout warning"><span class="callout-icon" aria-hidden="true">!</span><div><h3>Nei test 8 e 9 osserva il flusso</h3><p>Il Transmission Control Protocol (TCP) non garantisce una corrispondenza tra le operazioni di invio e quelle di ricezione. Descrivi come la tua soluzione si comporta nei due casi. Se non riesci a eseguire una prova, indica il motivo.</p></div></aside>
+    </section>
+
+    <section class="section reading" aria-labelledby="materiali-consegna">
+      <p class="eyebrow">Al termine</p>
+      <h2 id="materiali-consegna">Che cosa consegnare</h2>
+      <ul>
+        <li>i file Python realizzati;</li>
+        <li>la descrizione del protocollo applicativo effettivamente implementato, evidenziando eventuali modifiche rispetto a quello consegnato nel modulo Google;</li>
+        <li>i risultati del collaudo;</li>
+        <li>le eventuali difficoltà riscontrate.</li>
+      </ul>
+      <p><strong>Consegna anche una soluzione incompleta.</strong> Indica con precisione quali requisiti hai soddisfatto, quali non hai completato e quali prove hai eseguito.</p>
+      <aside class="callout success"><span class="callout-icon" aria-hidden="true">✓</span><div><h3>Il lavoro è documentato</h3><p>Un’altra persona deve poter avviare i programmi, comprendere il protocollo, ripetere i test e confrontare i risultati con le tue osservazioni.</p></div></aside>
+    </section>
+
+    <nav class="lesson-nav" aria-label="Navigazione dell’attività"><a href="../../lezioni/02-4-buffer-protocollo-righe/index.html">← Ripassa la lezione 2.4</a><a href="../../index.html">Indice del percorso</a></nav>
+  </main>
+  <footer class="site-footer"><div class="container"><p><strong>Docente: Prof. Marco Cocciniglia</strong></p><p><strong>TPSIT · Classe 5ª F · Attività di consolidamento 01</strong></p><p>Anno scolastico 2026/27 · Istituto Tecnico Archimede</p></div></footer>
+</body>
+</html>
