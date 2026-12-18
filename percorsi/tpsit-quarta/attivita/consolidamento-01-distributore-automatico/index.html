@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Attività individuale di consolidamento per TPSIT quarta: analizzare, realizzare, modificare e collaudare un simulatore JavaScript per un distributore automatico.">
+  <title>Attività di consolidamento 01 — Il distributore automatico</title>
+  <link rel="stylesheet" href="https://mcocciniglia.github.io/common/assets/style.css">
+  <link rel="stylesheet" href="https://mcocciniglia.github.io/common/assets/theme.css">
+  <link rel="stylesheet" href="../../../../assets/archimede.css">
+  <link rel="stylesheet" href="attivita.css">
+  <script defer src="https://mcocciniglia.github.io/common/assets/theme.js"></script>
+  <script defer src="../../../../assets/archimede.js"></script>
+  <link rel="icon" href="https://mcocciniglia.github.io/common/assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#contenuto">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="container site-bar">
+      <a class="brand" href="../../../../index.html"><span class="brand-mark" aria-hidden="true">A/27</span><span>Laboratori Archimede</span></a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a href="../../index.html">Percorso</a>
+        <button id="themeToggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Cambia tema"><span class="btn-label">Tema</span></button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero"><div class="container">
+    <nav class="breadcrumb" aria-label="Percorso"><a href="../../../../index.html">Home</a><span aria-hidden="true">/</span><a href="../../index.html">TPSIT quarta</a><span aria-hidden="true">/</span><span>Consolidamento 01</span></nav>
+    <p class="eyebrow">Consolidamento 01 · Pausa didattica</p>
+    <h1>Il distributore automatico</h1>
+    <p class="lead">Analizzare, programmare, modificare e collaudare</p>
+    <div class="meta-list" role="list" aria-label="Informazioni essenziali">
+      <span role="listitem">TPSIT · Classe quarta</span>
+      <span role="listitem">Durata: circa 2 ore</span>
+      <span role="listitem">Lavoro individuale</span>
+      <span role="listitem">Collaudo conclusivo tra pari</span>
+      <span role="listitem">Prerequisiti: lezioni 4.00–4.02</span>
+    </div>
+    <div class="hero-actions"><a class="button" href="#scenario">Comprendi il problema</a><a class="button secondary" href="#collaudo">Vai al collaudo</a></div>
+  </div></section>
+
+  <main id="contenuto" class="container">
+    <aside class="callout"><span class="callout-icon" aria-hidden="true">i</span><div>
+      <p class="eyebrow">Metodo di lavoro</p>
+      <h2>Prima comprendi, poi costruisci</h2>
+      <p>Il lavoro dell’informatico non consiste soltanto nello scrivere codice: occorre comprendere il problema, scegliere una soluzione, realizzarla e verificarne il funzionamento.</p>
+      <p>Oggi non userai nuovi strumenti di programmazione. Applicherai ciò che già conosci a una situazione diversa.</p>
+    </div></aside>
+
+    <section id="scenario" class="section reading" aria-labelledby="fase-1">
+      <p class="eyebrow">Fase 1 · 20 minuti · Comprendere il problema</p>
+      <h2 id="fase-1">Un simulatore per la scuola</h2>
+      <p>La scuola intende installare un distributore automatico di piccoli accessori informatici. Prima di acquistare il dispositivo, vuole verificare la logica di funzionamento attraverso un simulatore realizzato con una pagina Web.</p>
+      <p>Il distributore vende <strong>adattatori USB al prezzo unitario di 4 euro</strong>. L’utente inserisce la quantità desiderata e il denaro disponibile.</p>
+      <div class="card-grid">
+        <article class="card"><h3>Calcolare</h3><p>Il simulatore calcola il costo complessivo dell’acquisto.</p></article>
+        <article class="card"><h3>Decidere</h3><p>Verifica se il denaro è sufficiente e comunica se l’acquisto è possibile.</p></article>
+        <article class="card"><h3>Informare</h3><p>Indica il resto oppure quanto denaro manca.</p></article>
+        <article class="card"><h3>Controllare</h3><p>Gestisce quantità non valide e importi negativi.</p></article>
+      </div>
+      <h3>Prima di aprire l’editor</h3>
+      <p>Rispondi individualmente sul quaderno.</p>
+      <ol>
+        <li>Quali sono i dati di ingresso?</li>
+        <li>Quali dati sono già conosciuti?</li>
+        <li>Quali valori devono essere calcolati?</li>
+        <li>Quali decisioni deve prendere il programma?</li>
+        <li>In quale ordine devono essere eseguiti i controlli?</li>
+        <li>Quali valori inseriti dall’utente potrebbero creare problemi?</li>
+      </ol>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="casi-iniziali">
+        <table>
+          <caption id="casi-iniziali">Casi di prova della prima versione</caption>
+          <thead><tr><th scope="col">Quantità</th><th scope="col">Denaro</th><th scope="col">Risultato atteso</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">2</th><td>10 €</td><td>Acquisto riuscito, resto 2 €</td></tr>
+            <tr><th scope="row">3</th><td>12 €</td><td>Acquisto riuscito, nessun resto</td></tr>
+            <tr><th scope="row">4</th><td>10 €</td><td>Denaro insufficiente, mancano 6 €</td></tr>
+            <tr><th scope="row">0</th><td>10 €</td><td>Quantità non valida</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="fase-2">
+      <p class="eyebrow">Fase 2 · 40 minuti · Realizzazione autonoma</p>
+      <h2 id="fase-2">Costruisci la prima versione</h2>
+      <p>Realizza una pagina Web con un campo per la quantità, un campo per il denaro disponibile, un pulsante per simulare l’acquisto e un’area per il risultato. Il messaggio deve comparire nella pagina senza ricaricarla.</p>
+      <aside class="callout success"><span class="callout-icon" aria-hidden="true">✓</span><div><h3>Livello autonomo</h3><p>Prova a realizzare il simulatore usando soltanto il testo del problema e le lezioni precedenti. Gli indizi sono facoltativi: aprili solo se ti servono.</p></div></aside>
+      <div aria-labelledby="aiuti-progressivi">
+        <h3 id="aiuti-progressivi">Indizi progressivi</h3>
+        <details>
+          <summary>Indizio 1 — individua dati e risultati</summary>
+          <p>Chiediti quali valori devono essere disponibili durante il click: prezzo unitario, quantità, denaro, costo complessivo e, a seconda del caso, resto o denaro mancante. Mantieni separati i valori che rappresentano informazioni diverse.</p>
+        </details>
+        <details>
+          <summary>Indizio 2 — parti dall’HTML e ordina il lavoro</summary>
+          <p><a class="button" href="materiali/distributore-base.html" download="index.html">Scarica la struttura HTML iniziale</a></p>
+          <p>Collega un file <code>script.js</code> come nelle lezioni precedenti. Nel codice individua gli elementi della pagina; al click leggi i valori correnti, controlla prima i dati, esegui i calcoli necessari e infine mostra un messaggio adatto al caso osservato.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section reading" aria-labelledby="fase-3">
+      <p class="eyebrow">Fase 3 · 25 minuti · Il cliente cambia idea</p>
+      <h2 id="fase-3">Aggiungi lo sconto senza ricominciare</h2>
+      <p>Il responsabile del laboratorio decide di incentivare gli acquisti multipli. Per quantità pari o superiori a cinque adattatori, il distributore applicherà uno sconto del 10% sull’intero acquisto.</p>
+      <p>Prima di modificare il programma, rispondi sul quaderno.</p>
+      <ul>
+        <li>Quale parte del programma deve cambiare?</li>
+        <li>Quali parti possono rimanere invariate?</li>
+        <li>Lo sconto deve essere calcolato prima o dopo la verifica della disponibilità di denaro?</li>
+        <li>È necessario riscrivere tutto il programma?</li>
+      </ul>
+      <p>Prevedi individualmente i valori per 4, 5 e 6 adattatori. Non modificare ancora il codice.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="previsione-sconto">
+        <table>
+          <caption id="previsione-sconto">Previsione prima della modifica</caption>
+          <thead><tr><th scope="col">Quantità</th><th scope="col">Costo iniziale</th><th scope="col">Sconto</th><th scope="col">Costo finale</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">4</th><td><span class="visually-hidden">Da completare</span></td><td><span class="visually-hidden">Da completare</span></td><td><span class="visually-hidden">Da completare</span></td></tr>
+            <tr><th scope="row">5</th><td><span class="visually-hidden">Da completare</span></td><td><span class="visually-hidden">Da completare</span></td><td><span class="visually-hidden">Da completare</span></td></tr>
+            <tr><th scope="row">6</th><td><span class="visually-hidden">Da completare</span></td><td><span class="visually-hidden">Da completare</span></td><td><span class="visually-hidden">Da completare</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Ora modifica il programma e confronta i risultati ottenuti con le previsioni.</p>
+    </section>
+
+    <section id="collaudo" class="section" aria-labelledby="fase-4">
+      <p class="eyebrow">Fase 4 · 20 minuti · Collaudo tra pari</p>
+      <h2 id="fase-4">Verifica il programma di un compagno</h2>
+      <p>Prova il programma senza intervenire direttamente sul codice. Prima prevedi il risultato, poi esegui il test e registra ciò che osservi.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="piano-collaudo">
+        <table>
+          <caption id="piano-collaudo">Piano di collaudo del distributore automatico</caption>
+          <thead><tr><th scope="col">Quantità</th><th scope="col">Denaro disponibile</th><th scope="col">Risultato previsto</th><th scope="col">Risultato ottenuto</th><th scope="col">Esito del test</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">4</th><td>16 €</td><td></td><td></td><td></td></tr>
+            <tr><th scope="row">5</th><td>18 €</td><td></td><td></td><td></td></tr>
+            <tr><th scope="row">5</th><td>17 €</td><td></td><td></td><td></td></tr>
+            <tr><th scope="row">6</th><td>30 €</td><td></td><td></td><td></td></tr>
+            <tr><th scope="row">−2</th><td>20 €</td><td></td><td></td><td></td></tr>
+            <tr><th scope="row">1</th><td>0 €</td><td></td><td></td><td></td></tr>
+            <tr><th scope="row">2</th><td>−5 €</td><td></td><td></td><td></td></tr>
+            <tr><th scope="row">Caso inventato</th><td>Da scegliere</td><td></td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <aside class="callout warning"><span class="callout-icon" aria-hidden="true">!</span><div><h3>Un caso riuscito non basta</h3><p>Un programma che funziona con un solo dato non è necessariamente corretto. Controlla che gestisca tutti i casi richiesti e descrivi con precisione eventuali differenze tra previsione e risultato.</p></div></aside>
+    </section>
+
+    <section class="section reading" aria-labelledby="fase-5">
+      <p class="eyebrow">Fase 5 · 15 minuti · Riflessione individuale</p>
+      <h2 id="fase-5">Rifletti sul metodo usato</h2>
+      <p>Rispondi individualmente. Le domande servono per riconoscere ciò che hai consolidato e ciò su cui devi ancora lavorare.</p>
+      <ol>
+        <li>Quale parte del problema ti ha messo maggiormente in difficoltà?</li>
+        <li>Hai utilizzato gli indizi? Quali?</li>
+        <li>Quale errore hai commesso durante la realizzazione?</li>
+        <li>Come hai individuato e corretto l’errore?</li>
+        <li>Quali modifiche hai apportato dopo il cambiamento dei requisiti?</li>
+        <li>Sapresti realizzare un programma simile senza consultare le lezioni precedenti?</li>
+      </ol>
+    </section>
+
+    <section class="section reading" aria-labelledby="consegna-finale">
+      <p class="eyebrow">Al termine</p>
+      <h2 id="consegna-finale">Che cosa conservare</h2>
+      <ul>
+        <li>i file <code>index.html</code> e <code>script.js</code> della versione con sconto;</li>
+        <li>le risposte di analisi e le previsioni annotate sul quaderno;</li>
+        <li>la tabella del collaudo tra pari;</li>
+        <li>le risposte della riflessione individuale.</li>
+      </ul>
+      <p>Se il programma non è completo, conserva comunque il lavoro e indica quali casi hai verificato e quali difficoltà restano da risolvere.</p>
+    </section>
+
+    <nav class="lesson-nav" aria-label="Navigazione dell’attività"><a href="../../lezioni/02-preventivo-con-sconto/index.html">← Ripassa la lezione 4.02</a><a href="../../index.html">Indice del percorso</a></nav>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p><strong>Docente: Prof. Marco Cocciniglia</strong></p><p><strong>TPSIT · Classe quarta · Attività di consolidamento 01</strong></p><p>Anno scolastico 2026/27 · Istituto Tecnico Archimede</p></div></footer>
+</body>
+</html>
