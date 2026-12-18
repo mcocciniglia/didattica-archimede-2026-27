@@ -32,7 +32,7 @@
     <p class="lead">Analizzare, programmare, modificare e collaudare</p>
     <div class="meta-list" role="list" aria-label="Informazioni essenziali">
       <span role="listitem">TPSIT · Classe quarta</span>
-      <span role="listitem">Durata: circa 2 ore</span>
+      <span role="listitem">Durata indicativa: circa 2 ore</span>
       <span role="listitem">Lavoro individuale</span>
       <span role="listitem">Collaudo conclusivo tra pari</span>
       <span role="listitem">Prerequisiti: lezioni 4.00–4.02</span>
@@ -48,8 +48,18 @@
       <p>Oggi non userai nuovi strumenti di programmazione. Applicherai ciò che già conosci a una situazione diversa.</p>
     </div></aside>
 
+    <section class="section reading print-keep-together" aria-labelledby="traguardi-attivita">
+      <p class="eyebrow">Due traguardi</p>
+      <h2 id="traguardi-attivita">Consolida prima, poi affronta la modifica</h2>
+      <div class="card-grid">
+        <article class="card"><h3>Traguardo essenziale</h3><p>Realizza e collauda la prima versione del simulatore, senza sconto.</p></article>
+        <article class="card"><h3>Traguardo avanzato</h3><p>Conserva la prima versione, modifica i requisiti introducendo lo sconto e collauda la seconda versione.</p></article>
+      </div>
+      <p>I tempi delle fasi sono indicativi. Se incontri difficoltà, concentrati sul traguardo essenziale e documenta le prove che riesci a completare.</p>
+    </section>
+
     <section id="scenario" class="section reading" aria-labelledby="fase-1">
-      <p class="eyebrow">Fase 1 · 20 minuti · Comprendere il problema</p>
+      <p class="eyebrow">Fase 1 · 20 minuti indicativi · Comprendere il problema</p>
       <h2 id="fase-1">Un simulatore per la scuola</h2>
       <p>La scuola intende installare un distributore automatico di piccoli accessori informatici. Prima di acquistare il dispositivo, vuole verificare la logica di funzionamento attraverso un simulatore realizzato con una pagina Web.</p>
       <p>Il distributore vende <strong>adattatori USB al prezzo unitario di 4 euro</strong>. L’utente inserisce la quantità desiderata e il denaro disponibile.</p>
@@ -57,7 +67,7 @@
         <article class="card"><h3>Calcolare</h3><p>Il simulatore calcola il costo complessivo dell’acquisto.</p></article>
         <article class="card"><h3>Decidere</h3><p>Verifica se il denaro è sufficiente e comunica se l’acquisto è possibile.</p></article>
         <article class="card"><h3>Informare</h3><p>Indica il resto oppure quanto denaro manca.</p></article>
-        <article class="card"><h3>Controllare</h3><p>Gestisce quantità non valide e importi negativi.</p></article>
+        <article class="card"><h3>Controllare</h3><p>Accetta soltanto quantità intere e strettamente positive e importi maggiori o uguali a zero. I campi vuoti sono dati non validi; il denaro valido ma insufficiente è un caso diverso.</p></article>
       </div>
       <h3>Prima di aprire l’editor</h3>
       <p>Rispondi individualmente sul quaderno.</p>
@@ -78,17 +88,20 @@
             <tr><th scope="row">3</th><td>12 €</td><td>Acquisto riuscito, nessun resto</td></tr>
             <tr><th scope="row">4</th><td>10 €</td><td>Denaro insufficiente, mancano 6 €</td></tr>
             <tr><th scope="row">0</th><td>10 €</td><td>Quantità non valida</td></tr>
+            <tr><th scope="row">2,5</th><td>20 €</td><td>Quantità non valida</td></tr>
+            <tr><th scope="row">Campo vuoto</th><td>20 €</td><td>Quantità non valida</td></tr>
+            <tr><th scope="row">2</th><td>Campo vuoto</td><td>Importo non valido</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
     <section class="section" aria-labelledby="fase-2">
-      <p class="eyebrow">Fase 2 · 40 minuti · Realizzazione autonoma</p>
+      <p class="eyebrow">Fase 2 · 40 minuti indicativi · Realizzazione autonoma</p>
       <h2 id="fase-2">Costruisci la prima versione</h2>
       <p>Realizza una pagina Web con un campo per la quantità, un campo per il denaro disponibile, un pulsante per simulare l’acquisto e un’area per il risultato. Il messaggio deve comparire nella pagina senza ricaricarla.</p>
       <aside class="callout success"><span class="callout-icon" aria-hidden="true">✓</span><div><h3>Livello autonomo</h3><p>Prova a realizzare il simulatore usando soltanto il testo del problema e le lezioni precedenti. Gli indizi sono facoltativi: aprili solo se ti servono.</p></div></aside>
-      <div aria-labelledby="aiuti-progressivi">
+      <section aria-labelledby="aiuti-progressivi">
         <h3 id="aiuti-progressivi">Indizi progressivi</h3>
         <details>
           <summary>Indizio 1 — individua dati e risultati</summary>
@@ -99,12 +112,13 @@
           <p><a class="button" href="materiali/distributore-base.html" download="index.html">Scarica la struttura HTML iniziale</a></p>
           <p>Collega un file <code>script.js</code> come nelle lezioni precedenti. Nel codice individua gli elementi della pagina; al click leggi i valori correnti, controlla prima i dati, esegui i calcoli necessari e infine mostra un messaggio adatto al caso osservato.</p>
         </details>
-      </div>
+      </section>
     </section>
 
     <section class="section reading" aria-labelledby="fase-3">
-      <p class="eyebrow">Fase 3 · 25 minuti · Il cliente cambia idea</p>
+      <p class="eyebrow">Fase 3 · 25 minuti indicativi · Il cliente cambia idea</p>
       <h2 id="fase-3">Aggiungi lo sconto senza ricominciare</h2>
+      <p>Prima di modificare il programma, conserva la prima versione in una cartella separata con i suoi file <code>index.html</code> e <code>script.js</code>. Crea quindi una seconda cartella, anch’essa con <code>index.html</code> e <code>script.js</code>, per la versione con sconto.</p>
       <p>Il responsabile del laboratorio decide di incentivare gli acquisti multipli. Per quantità pari o superiori a cinque adattatori, il distributore applicherà uno sconto del 10% sull’intero acquisto.</p>
       <p>Prima di modificare il programma, rispondi sul quaderno.</p>
       <ul>
@@ -129,30 +143,52 @@
     </section>
 
     <section id="collaudo" class="section" aria-labelledby="fase-4">
-      <p class="eyebrow">Fase 4 · 20 minuti · Collaudo tra pari</p>
+      <p class="eyebrow">Fase 4 · 20 minuti indicativi · Collaudo tra pari</p>
       <h2 id="fase-4">Verifica il programma di un compagno</h2>
       <p>Prova il programma senza intervenire direttamente sul codice. Prima prevedi il risultato, poi esegui il test e registra ciò che osservi.</p>
-      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="piano-collaudo">
+      <h3>Collaudo del traguardo essenziale</h3>
+      <p>Usa la prima versione, senza sconto.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="piano-collaudo-essenziale">
         <table>
-          <caption id="piano-collaudo">Piano di collaudo del distributore automatico</caption>
+          <caption id="piano-collaudo-essenziale">Piano di collaudo della prima versione</caption>
           <thead><tr><th scope="col">Quantità</th><th scope="col">Denaro disponibile</th><th scope="col">Risultato previsto</th><th scope="col">Risultato ottenuto</th><th scope="col">Esito del test</th></tr></thead>
           <tbody>
-            <tr><th scope="row">4</th><td>16 €</td><td></td><td></td><td></td></tr>
-            <tr><th scope="row">5</th><td>18 €</td><td></td><td></td><td></td></tr>
-            <tr><th scope="row">5</th><td>17 €</td><td></td><td></td><td></td></tr>
-            <tr><th scope="row">6</th><td>30 €</td><td></td><td></td><td></td></tr>
+            <tr><th scope="row">2</th><td>10 €</td><td></td><td></td><td></td></tr>
+            <tr><th scope="row">3</th><td>12 €</td><td></td><td></td><td></td></tr>
+            <tr><th scope="row">4</th><td>10 €</td><td></td><td></td><td></td></tr>
+            <tr><th scope="row">0</th><td>10 €</td><td></td><td></td><td></td></tr>
             <tr><th scope="row">−2</th><td>20 €</td><td></td><td></td><td></td></tr>
+            <tr><th scope="row">2,5</th><td>20 €</td><td></td><td></td><td></td></tr>
+            <tr><th scope="row">Campo vuoto</th><td>20 €</td><td></td><td></td><td></td></tr>
             <tr><th scope="row">1</th><td>0 €</td><td></td><td></td><td></td></tr>
             <tr><th scope="row">2</th><td>−5 €</td><td></td><td></td><td></td></tr>
+            <tr><th scope="row">2</th><td>Campo vuoto</td><td></td><td></td><td></td></tr>
             <tr><th scope="row">Caso inventato</th><td>Da scegliere</td><td></td><td></td><td></td></tr>
           </tbody>
         </table>
+      </div>
+      <div class="print-keep-together">
+        <h3>Collaudo del traguardo avanzato</h3>
+        <p>Se hai completato la modifica dei requisiti, usa la versione con sconto.</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-labelledby="piano-collaudo-avanzato">
+          <table>
+            <caption id="piano-collaudo-avanzato">Piano di collaudo della versione con sconto</caption>
+            <thead><tr><th scope="col">Quantità</th><th scope="col">Denaro disponibile</th><th scope="col">Risultato previsto</th><th scope="col">Risultato ottenuto</th><th scope="col">Esito del test</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">4</th><td>16 €</td><td></td><td></td><td></td></tr>
+              <tr><th scope="row">5</th><td>18 €</td><td></td><td></td><td></td></tr>
+              <tr><th scope="row">5</th><td>17 €</td><td></td><td></td><td></td></tr>
+              <tr><th scope="row">6</th><td>30 €</td><td></td><td></td><td></td></tr>
+              <tr><th scope="row">Caso inventato</th><td>Da scegliere</td><td></td><td></td><td></td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
       <aside class="callout warning"><span class="callout-icon" aria-hidden="true">!</span><div><h3>Un caso riuscito non basta</h3><p>Un programma che funziona con un solo dato non è necessariamente corretto. Controlla che gestisca tutti i casi richiesti e descrivi con precisione eventuali differenze tra previsione e risultato.</p></div></aside>
     </section>
 
     <section class="section reading" aria-labelledby="fase-5">
-      <p class="eyebrow">Fase 5 · 15 minuti · Riflessione individuale</p>
+      <p class="eyebrow">Fase 5 · 15 minuti indicativi · Riflessione individuale</p>
       <h2 id="fase-5">Rifletti sul metodo usato</h2>
       <p>Rispondi individualmente. Le domande servono per riconoscere ciò che hai consolidato e ciò su cui devi ancora lavorare.</p>
       <ol>
@@ -169,7 +205,8 @@
       <p class="eyebrow">Al termine</p>
       <h2 id="consegna-finale">Che cosa conservare</h2>
       <ul>
-        <li>i file <code>index.html</code> e <code>script.js</code> della versione con sconto;</li>
+        <li>una cartella per la prima versione, con i propri file <code>index.html</code> e <code>script.js</code>;</li>
+        <li>una cartella separata per la versione con sconto, con i propri file <code>index.html</code> e <code>script.js</code>, se hai affrontato il traguardo avanzato;</li>
         <li>le risposte di analisi e le previsioni annotate sul quaderno;</li>
         <li>la tabella del collaudo tra pari;</li>
         <li>le risposte della riflessione individuale.</li>
