@@ -42,7 +42,9 @@ didattico, completare nell'ordine i controlli pertinenti:
 
 1. verificare che la directory corrente sia quella autorizzata;
 2. verificare il branch corrente e leggere `git status --short --branch`;
-3. leggere integralmente questo `AGENTS.md`;
+3. leggere integralmente questo `AGENTS.md` e consultare
+   `fonti/WORK_IN_PROGRESS.md`, se presente, confrontando
+   le informazioni registrate con lo stato effettivo del repository;
 4. individuare con precisione il percorso didattico interessato;
 5. leggere la roadmap Markdown corrispondente e, in caso di dubbio sui
    contenuti, consultare la fonte originale in `fonti/` senza versionarla;
@@ -332,9 +334,23 @@ Regole operative:
   richiesta esplicita;
 - non usare CSS inline;
 - non introdurre framework CSS o dipendenze remote non autorizzate;
-- prima di aggiungere una classe, verificare template e catalogo dei
-  componenti;
-- aggiungere componenti nuovi soltanto se riutilizzabili e privi di conflitti;
+- prima di introdurre nuovi stili, verificare gli asset condivisi,
+  i template e il catalogo dei componenti;
+- privilegiare il riutilizzo dei componenti grafici esistenti,
+  evitando duplicazioni e ridefinizioni non necessarie;
+- introdurre un CSS locale soltanto quando una lezione o
+  un'esercitazione presenta esigenze grafiche specifiche
+  non soddisfatte dai componenti esistenti;
+- limitare gli effetti del CSS locale alla pagina o all'attività
+  interessata;
+- valutare l'integrazione in assets/archimede.css dei componenti
+  effettivamente riutilizzabili, previa autorizzazione del docente;
+- verificare che ogni modifica agli asset condivisi non produca
+  regressioni negli altri percorsi didattici;
+- motivare nel resoconto finale l'introduzione di nuovi fogli
+  di stile o la modifica di quelli condivisi;
+- evitare che una nuova lezione dipenda da modifiche agli asset
+  condivisi non ancora autorizzate per la pubblicazione;
 - mantenere nomi di classi descrittivi e non legati a una singola frase;
 - rendere le immagini responsive con proporzioni stabili e senza scorrimento
   orizzontale;
@@ -542,6 +558,51 @@ Piccoli aggiornamenti a indice o navigazione sono ammessi solo se indispensabili
 per rendere raggiungibile e coerente il contenuto richiesto. Devono essere
 spiegati nel resoconto finale.
 
+### 15.1 Continuità operativa e ripresa del lavoro
+
+Mantenere aggiornato il file locale `fonti/WORK_IN_PROGRESS.md`
+per consentire la ripresa delle attività anche dopo interruzioni,
+cambi di agente o interventi manuali del docente.
+
+Per ogni attività non banale registrare:
+
+- percorso didattico interessato;
+- obiettivo e vincoli dell'attività;
+- operazioni completate;
+- operazioni ancora da svolgere;
+- file creati o modificati;
+- decisioni progettuali rilevanti;
+- verifiche effettuate e relativo esito;
+- verifiche ancora necessarie;
+- problemi riscontrati;
+- stato dei commit e della pubblicazione;
+- prossimo passo operativo.
+
+Aggiornare il documento all'inizio dell'attività e al
+completamento di ogni fase significativa, senza attendere
+la conclusione dell'intero lavoro.
+
+Alla ripresa di un'attività, verificare sempre la corrispondenza
+tra il documento e lo stato effettivo dei file e del repository Git.
+
+Considerare la possibilità che il docente abbia modificato
+o pubblicato manualmente parte dei contenuti durante
+l'interruzione.
+
+In caso di pubblicazioni selettive mediante cherry-pick,
+confrontare anche il contenuto effettivo dei file e non soltanto
+gli identificativi dei commit.
+
+Non annullare pubblicazioni o modifiche intervenute nel
+frattempo senza autorizzazione esplicita.
+
+Git rimane la fonte autorevole sullo stato effettivo dei file
+versionati. WORK_IN_PROGRESS.md documenta le intenzioni,
+le decisioni e lo stato operativo delle attività.
+
+Il documento deve rimanere locale, escluso da Git e dalla
+pubblicazione del sito.
+
 ## 16. Controlli obbligatori
 
 Prima di considerare conclusa una modifica, eseguire per quanto pertinente:
@@ -564,6 +625,7 @@ Prima di considerare conclusa una modifica, eseguire per quanto pertinente:
 16. verifica che `fonti/`, DOCX e ZIP restino ignorati e non tracciati;
 17. controllo dello stato Git e dell'elenco esatto dei file modificati;
 18. riepilogo finale di modifiche, controlli superati e limiti della verifica.
+19. aggiornamento dello stato dell'attività in `fonti/WORK_IN_PROGRESS.md`.
 
 Non dichiarare un controllo non eseguito. Se il browser visuale non è
 disponibile, dichiararlo esplicitamente: i controlli statici su CSS e markup
