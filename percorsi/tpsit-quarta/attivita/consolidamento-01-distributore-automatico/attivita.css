@@ -1,4 +1,9 @@
 @media print {
+  .print-keep-together,
+  details {
+    break-inside: avoid;
+  }
+
   main {
     padding-block: 2rem 0;
   }
