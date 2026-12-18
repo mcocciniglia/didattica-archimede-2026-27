@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Struttura HTML iniziale per il simulatore del distributore automatico.">
+  <title>Simulatore del distributore automatico</title>
+</head>
+<body>
+  <header>
+    <h1>Distributore automatico</h1>
+    <p>Inserisci i dati e simula l’acquisto di adattatori USB.</p>
+  </header>
+
+  <main>
+    <p>
+      <label for="quantita">Quantità di adattatori</label>
+      <input id="quantita" type="number" min="1" step="1" value="1">
+    </p>
+    <p>
+      <label for="denaro">Denaro disponibile in euro</label>
+      <input id="denaro" type="number" min="0" step="0.01" value="0">
+    </p>
+    <p><button id="simula" type="button">Simula l’acquisto</button></p>
+    <p id="risultato" aria-live="polite">Il risultato comparirà qui.</p>
+  </main>
+</body>
+</html>
